@@ -15,5 +15,6 @@
     { "id": "praia",       "nome": "Praia",       "descricao": "caminhada na beira do mar" },
     { "id": "parque",      "nome": "Parque",      "descricao": "trilha, lago e muito verde" },
     { "id": "cinema",      "nome": "Cinema",      "descricao": "sessão dupla com pipoca grande" }
+    { "id": "cafeteria",   "nome": "Cafeteria",   "descricao": "ainda mais calmo no fim do dia" }
   ]
 }
