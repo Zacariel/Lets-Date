@@ -382,10 +382,10 @@
   
   {
     "id": "thiago",
-    "nome": "Thiago Nakamura",
+    "nome": "Thiago Sato",
     "idade": 24,
     "genero": "Homem",
-    "biografia": "Programador de dia, mestre de RPG à noite. Coleciono jogos de tabuleiro e conheço todos os parques da cidade que têm wi-fi grátis. Moletom é meu uniforme.",
+    "biografia": "Vivendo intensamente como programador de dia e mestre de RPG à noite. Coleciono jogos de tabuleiro e conheço todos os lugares da cidade que têm wi-fi grátis.",
     "preferencias": { "roupa": "casual", "presente": "jogo-tabuleiro", "local": "parque" },
     "topicos": [
       {
@@ -405,6 +405,33 @@
           { "qualidade": "Ruim",    "texto": "Uma balada lotada até o sol nascer.", "resposta": "Minha bateria social acaba em 40 minutos, haha." },
           { "qualidade": "Pessimo", "texto": "Qualquer coisa, desde que você deixe o celular em casa.", "resposta": "Eu sou programador, {apelido}. O celular é parte do meu corpo." }
         ]
+      },
+      {
+        "fala": "Passei boa parte da madrugada preparando uma campanha nova de RPG. Acho que meus jogadores ainda não estão preparados para o que vem por aí >:)",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Bom, eu nunca joguei RPG de mesa, mas sempre tive curiosidade de experimentar.", "resposta": "Então você PRECISA participar de uma sessão minha algum dia :D Prometo que vou te explicar as regras direitinho antes da sessão hehehe" },
+          { "qualidade": "Regular", "texto": "As melhores campanhas são cheias de surpresas. Gosto quando o mestre realmente se dedica à história.", "resposta": "TOTALMENTE! Já estou imaginando as reviravoltas e os personagens entrando em desespero HAHA!" },
+          { "qualidade": "Ruim",    "texto": "Parece trabalhoso demais inventar uma história inteira só para jogar.", "resposta": "Dá um trabalhão meeeesmo, mas é justamente essa parte que eu mais gosto! Criar todos esses mundos é divertido demais." },
+          { "qualidade": "Pessimo", "texto": "Acho meio estranho ficar fingindo ser outra pessoa durante um jogo.", "resposta": "HAHAHA! CARA, é justamente essa a graça! Mas OK, nem todo mundo está pronto para embarcar numa aventura dessas." }
+        ]
+      },
+      {
+        "fala": "Po, tem dias em que meu código simplesmente não funciona e eu passo horas procurando um erro que estava bem na minha frente HAHA",
+        "opcoes": [
+           { "qualidade": "Bom",     "texto": "Pelo menos quando você encontra o erro, finalmente da aquela sensação maravilhosa de vitória.", "resposta": "EXATAMENTE! ^^ É quase como derrotar um chefão depois de várias tentativas. Até ganho experiência de verdade HAHAHA." },
+           { "qualidade": "Regular", "texto": "Imagino que seja frustrante, mas todo trabalho tem seus desafios.", "resposta": "Real, não da pra fugir. O segredo é ter paciência e lembrar de fazer pausas antes de começar a discutir com o computador pela décima vez no dia." },
+           { "qualidade": "Ruim",    "texto": "Não entendo como alguém consegue passar tanto tempo olhando para uma tela.", "resposta": "HAHAHA, acostumei! Mas sempre saio um pouco pra lembrar que existe um mundo fora do monitor." },
+           { "qualidade": "Pessimo", "texto": "Se você fosse realmente bom, não cometeria tantos erros.", "resposta": "OLOCO, descobrimos o primeiro programador perfeito da história! Me avisa quando inventarem um computador que nunca dá problema, por favor, mestre." }
+        ]
+      },
+      {
+        "fala": "Uma das coisas que mais gosto nos parques é encontrar um cantinho tranquilo, abrir meu notebook e trabalhar ao ar livre.",
+        "opcoes": [
+           { "qualidade": "Bom",     "texto": "Parece uma ótima maneira de mudar de ambiente! Sair um pouco do quarto e tocar a grama.", "resposta": "HAHA! Bem assim mesmo!! Um pouco de sombra, ar fresco e wi-fi funcionando. Não preciso de muito mais que isso." },
+           { "qualidade": "Regular", "texto": "Prefiro trabalhar em casa, onde tenho tudo organizado do meu jeito.", "resposta": "É muuuito bom! Mas recomendo experimentar um dia, principalmente quando o clima ta colaborando." },
+           { "qualidade": "Ruim",    "texto": "Eu não conseguiria trabalhar com tanta coisa acontecendo ao redor.", "resposta": "HAHAHA! No começo também me distraía BASTANTE, mas acabei gostando desse ambiente mais descontraído." },
+           { "qualidade": "Pessimo", "texto": "Levar notebook para o parque parece uma ótima maneira de estragar um passeio.", "resposta": "É que não é simplesmente um passeio! Mas prometo que também sei fechar o notebook e aproveitar o tempo sem trabalhar quando eu quero." }
+        ]
       }
     ],
     "conviteAceito": "Acerto crítico! Aceito, {apelido}! Vou levar meus dados da sorte.",
@@ -421,7 +448,7 @@
   },
   {
     "id": "rafael",
-    "nome": "Rafael Antunes",
+    "nome": "Rafael Marco Antunes",
     "idade": 34,
     "genero": "Homem",
     "biografia": "Advogado e sommelier nas horas vagas. Acredito que um bom vinho e uma boa conversa resolvem quase tudo. Pontualidade é um charme.",
@@ -444,7 +471,34 @@
           { "qualidade": "Ruim",    "texto": "Um rodízio de pizza, quanto mais barato melhor.", "resposta": "Tem seu valor... mas não é bem o meu estilo." },
           { "qualidade": "Pessimo", "texto": "Ficar em casa vendo vídeo de gatinho.", "resposta": "Acho que nossas agendas não vão bater." }
         ]
-      }
+      },
+      {
+        "fala": "Tenho o hábito de escolher um vinho diferente para cada ocasião. Acredito que a escolha correta melhora em 100% a experiência.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Adoraria conhecer suas recomendações. Gosto da ideia de descobrir novos sabores.", "resposta": "Será um prazer apresentar algumas das minhas opções favoritas. Tenho um tinto que acredito combinar perfeitamente com um jantar agradável." },
+          { "qualidade": "Regular", "texto": "Não entendo muito de vinhos, mas tenho um apreço especial por bebidas com álcool haha.", "resposta": "Não precisa ser especialista para apreciar um bom vinho. Aliás, curiosidade é um excelente ponto de partida." },
+          { "qualidade": "Ruim",    "texto": "Normalmente escolho o mais barato da carta.", "resposta": "É econômico, sem dúvidas. Embora eu acredite que algumas experiências mereçam um investimento mais generoso." },
+          { "qualidade": "Pessimo", "texto": "Vinho é tudo igual. Nunca entendi essa preocupação com rótulos.", "resposta": "Receio que você esteja subestimando bastante o assunto. Existem diferenças interessantes que vão muito além do rótulo, você deveria treinar o paladar." }
+        ]
+      },
+      {
+        "fala": "Uma coisa que aprendi com meus anos de vida, é que pontualidade diz muito sobre alguém. Gosto de pessoas que respeitam os compromissos que assumem.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Penso da mesma forma. Cumprir o horário é uma demonstração simples de consideração pelo compromisso marcado.", "resposta": "Muito bem, {apelido}. Essa resposta também diz muito sobre a sua pessoa." },
+          { "qualidade": "Regular", "texto": "Imprevistos acontecem, mas avisar com antecedência é o mínimo.", "resposta": "Naturalmente. Não podemos controlar o mundo ao nosso redor, devemos apenas ter consideração pelo outro. Uma mensagem evita muitos aborrecimentos." },
+          { "qualidade": "Ruim",    "texto": "Costumo me atrasar um pouco, mas sempre chego.", "resposta": "Hm. Talvez um relógio novo seja um investimento interessante para o futuro." },
+          { "qualidade": "Pessimo", "texto": "Não vejo problema em deixar alguém esperando. Se tem tempo, espera.", "resposta": "Receio que não compartilhemos da mesma visão sobre respeito. Meu tempo é valioso, e acredito que o seu também deveria ser." }
+        ]
+      },
+      {
+        "fala": "Sempre achei que a maneira como alguém se apresenta diz muito mais sobre a sua personalidade do que as roupas que ela usa. A elegância está nos detalhes.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Elegância tem muito mais a ver com postura, educação e atitude do outro do que com as roupas que ele escolhe usar.", "resposta": "Isso, exato. Uma pessoa pode vestir o traje da marca mais cara possível e ainda assim não ter a menor elegância. É o conjunto das atitudes que realmente fazem a diferença." },
+          { "qualidade": "Regular", "texto": "Acho que as roupas também ajudam a expressar quem somos, mas não contam a história toda.", "resposta": "Uma observação interessante. Acredito que a aparência seja apenas a introdução daquilo que você realmente é; no fim, é a personalidade que determina se vale a pena continuar a interação." },
+          { "qualidade": "Ruim",    "texto": "Nunca pensei muito nisso. Para mim, basta estar confortável.", "resposta": "Estar confortável é muito importante, naturalmente. Mas os pequenos gestos de consideração e cuidado também dizem bastante sobre alguém." },
+          { "qualidade": "Pessimo", "texto": "Acredito que o que mais importa é estar bem vestido.", "resposta": "Curioso... como demostrei, penso exatamente o contrário. Um bom traje pode impressionar por alguns minutos, mas dificilmente sustenta uma personalidade vazia, sem graça." }
+        ]
+      }     
     ],
     "conviteAceito": "Será um prazer, {apelido}. Deixe a carta de vinhos comigo.",
     "conviteRecusado": "Agradeço, {apelido}, mas prefiro declinar.",
