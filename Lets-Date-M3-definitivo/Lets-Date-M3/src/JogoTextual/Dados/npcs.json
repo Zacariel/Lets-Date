@@ -590,36 +590,36 @@
       {
         "fala": "To pensando em visitar uma cafeteria nova neste fim de semana. Você gosta desses lugares?",
         "opcoes": [
-          { "qualidade": "Bom", "texto": "Amo, um café gostoso e uma boa conversa são uma combinação perfeita.", "resposta": "SIM! Você me entende certinho! Já estou pensando em qual cafeteria podemos conhecer ;)" },
+          { "qualidade": "Bom",     "texto": "Amo, um café gostoso e uma boa conversa são uma combinação perfeita.", "resposta": "SIM! Você me entende certinho! Já estou pensando em qual cafeteria podemos conhecer ;)" },
           { "qualidade": "Regular", "texto": "Vou muito pouco, mas foram lugares muito agradáveis.", "resposta": "São mesmo! Principalmente quando encontramos um lugar aconchegante com um café bem gostoso." },
-          { "qualidade": "Ruim", "texto": "Prefiro tomar café em casa. Não vejo muita graça nesses lugares.", "resposta": "Também gosto de ficar em casa, mas às vezes mudar um pouquinho de ambiente faz bem." },
+          { "qualidade": "Ruim",     "texto": "Prefiro tomar café em casa. Não vejo muita graça nesses lugares.", "resposta": "Também gosto de ficar em casa, mas às vezes mudar um pouquinho de ambiente faz bem." },
           { "qualidade": "Pessimo", "texto": "Que programa sem graça. Você não sabe se divertir?", "resposta": "Bom, eu gosto de coisas simples, não acho que isso seja motivo para julgamento." }
         ]
       },
       {
         "fala": "Qual tipo de música você costuma ouvir quando quer relaxar?",
         "opcoes": [
-          { "qualidade": "Bom", "texto": "Gosto de músicas acústicas e melodias mais tranquilas. Ajudam a esquecer os problemas da vida.", "resposta": "Ohh que coincidência! Tenho várias playlists assim, acho que poderíamos trocar algumas músicas." },
+          { "qualidade": "Bom",     "texto": "Gosto de músicas acústicas e melodias mais tranquilas. Ajudam a esquecer os problemas da vida.", "resposta": "Ohh que coincidência! Tenho várias playlists assim, acho que poderíamos trocar algumas músicas." },
           { "qualidade": "Regular", "texto": "Escuto um pouco de tudo, depende bastante do meu humor no momento.", "resposta": "Hahaha, sou um pouco assim também! Não consigo ouvir sempre as mesmas coisas." },
-          { "qualidade": "Ruim", "texto": "Só escuto músicas agitadas, se não fico entediado.", "resposta": "Ahh, entendi! Acho que nossas playlists seriam bem diferentes então." },
+          { "qualidade": "Ruim",     "texto": "Só escuto músicas agitadas, se não fico entediado.", "resposta": "Ahh, entendi! Acho que nossas playlists seriam bem diferentes então." },
           { "qualidade": "Pessimo", "texto": "Que pergunta boba. Música é tudo igual.", "resposta": "Definitivamente não concordo com você..." }
         ]
       },
       {
         "fala": "Se você pudesse passar um dia inteiro fazendo qualquer coisa, sem se preocupar com horários ou obrigações, como seria?",
         "opcoes": [
-          { "qualidade": "Bom", "texto": "Acho que eu começaria tomando um café, passearia por algum lugar e terminaria o dia na companhia de alguém que eu goste...", "resposta": "Aaaah, esse seria um dia perfeito! Acho que não precisamos de planos muito elaborados para aproveitar o dia hehe" },
+          { "qualidade": "Bom",     "texto": "Acho que eu começaria tomando um café, passearia por algum lugar e terminaria o dia na companhia de alguém que eu goste...", "resposta": "Aaaah, esse seria um dia perfeito! Acho que não precisamos de planos muito elaborados para aproveitar o dia hehe" },
           { "qualidade": "Regular", "texto": "Ficaria em casa descansando, assistindo alguma coisa e aproveitando meu tempo livre.", "resposta": "Hahaha, também é uma ótima opção! Tem vezes que só preciso de um dia calmo e sem preocupações." },
-          { "qualidade": "Ruim", "texto": "Faria alguma coisa mais emocionante, quem sabe aproveitar o tempo livre pra curtir uma festa.", "resposta": "Legal!! Cada pessoa tem uma ideia diferente do que seria um dia perfeito." },
-          { "qualidade": "Pessimo", "texto": "Um dia inteiro sem obrigações seria desperdiçado. Não gosto dessa ideia de ficar sem fazer nada útil.", "resposta": "Mas descansar também é importante... não precisamos ser produtivos o tempo todo." },
+          { "qualidade": "Ruim",     "texto": "Faria alguma coisa mais emocionante, quem sabe aproveitar o tempo livre pra curtir uma festa.", "resposta": "Legal!! Cada pessoa tem uma ideia diferente do que seria um dia perfeito." },
+          { "qualidade": "Pessimo",  "texto": "Um dia inteiro sem obrigações seria desperdiçado. Não gosto dessa ideia de ficar sem fazer nada útil.", "resposta": "Mas descansar também é importante... não precisamos ser produtivos o tempo todo." },
         ]
       },
       {
         "fala": "Sempre fico um pouquinho triste quando termino um livro MUITO bom. Parece que estou me despedindo de pessoas que conheci de verdade hahaha",
         "opcoes": [
-          { "qualidade": "Bom", "texto": "Sei exatamente como é! Quando a história é boa demais só dá vontade de esquecer tudo e começar a ler de novo.", "resposta": "SIMM! Hahaha! Às vezes queria poder apagar minha memória só para sentir aquela emoção pela primeira vez outra vez!" },
+          { "qualidade": "Bom",     "texto": "Sei exatamente como é! Quando a história é boa demais só dá vontade de esquecer tudo e começar a ler de novo.", "resposta": "SIMM! Hahaha! Às vezes queria poder apagar minha memória só para sentir aquela emoção pela primeira vez outra vez!" },
           { "qualidade": "Regular", "texto": "Nunca senti isso, mas consigo entender o carinho que você cria pelos personagens.", "resposta": "É uma sensação meio difícil de explicar, mas fico feliz que consiga me entender!" },
-          { "qualidade": "Ruim", "texto": "Quando termino um livro, simplesmente procuro outro. Não vejo motivo para ficar triste.", "resposta": "Hahaha, acho que você consegue seguir em frente bem mais rápido do que eu! Ou talvez nunca tenha se apaixonado tanto por uma história." },
+          { "qualidade": "Ruim",    "texto": "Quando termino um livro, simplesmente procuro outro. Não vejo motivo para ficar triste.", "resposta": "Hahaha, acho que você consegue seguir em frente bem mais rápido do que eu! Ou talvez nunca tenha se apaixonado tanto por uma história." },
           { "qualidade": "Pessimo", "texto": "Você sabe que esses personagens nem existem de verdade, né?", "resposta": "Claro que sei! Mas isso não significa que não possamos nos apegar às suas histórias de vida..." },
         ]
       }   
@@ -634,9 +634,75 @@
     ],
     "reacaoBiografia": "Gostei de ler \"{palavra}\" na bio! Acho que já temos algo em comum..."
   },
+  {
+    "id": "bianca",
+    "nome": "Bianca Oliveira Valença",
+    "idade": 31,
+    "genero": "Mulher",
+    "biografia": "Apaixonadaa por desafios! Adoro praticar esportes e conhecer pessoas que não têm medo de sair da rotina. Não gosto de ficar parada e estou sempre procurando alguma coisa nova para fazer!",
+    "preferencias": { "roupa": "esportivo", "presente": "jogo-tabuleiro", "local": "parque" },
+    "topicos": [
+      {
+        "fala": "E aí! Me fala, você gosta de praticar algum esporte ou é mais do tipo que prefere ficar em casa mesmo?",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Gosto bastante! Sou muito ativo, então preciso sempre estar em movimento haha.", "resposta": "BOAAA! Finalmente alguém que gosta de se mecher! Temos que combinar alguma atividade qualquer dia desses!" },
+          { "qualidade": "Regular", "texto": "Não pratico muito, mas gosto de acompanhar alguns campeonatos.", "resposta": "Também gosto muito!! Mas no fim, sempre vou preferir fazer na prática haha." },
+          { "qualidade": "Ruim",    "texto": "Não gosto muito de esportes. Prefiro atividades mais tranquilas.", "resposta": "Ahh, tudo bem! Não vou obrigar você a correr comigo, pode deixar." },
+          { "qualidade": "Pessimo", "texto": "Esportes são meio ridículos. Só servem para fazer as pessoas perderem tempo.", "resposta": "Discordo completamente! Mas cada um tem sua opinião, né? Fazer o que!" },
+        ]
+      },
+      {
+        "fala": "Sou competitiva até fora dos esportes! Espere pra ver quando a gente decidir jogar algo juntos HAHA",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Muito bom saber! Mas não reclama quando eu ganhar de você, hein?", "resposta": "HAHAHA! Olha só que confiança! Gostei viu, vai ser muito mais divertido ter alguém que não desiste fácil!!!" },
+          { "qualidade": "Regular", "texto": "Gosto de jogar para me divertir, não levo muito a sério quem ganha ou perde.", "resposta": "O importante é se divertir, mas não espere que eu facilite pra você!" },
+          { "qualidade": "Ruim",    "texto": "Não sou muito competitivo, prefiro jogos cooperativos, sabe?.", "resposta": "Ahh, também jogo jogos assim! Mas confesso que minhas preferências são bem específicas." },
+          { "qualidade": "Pessimo", "texto": "Você parece ser do tipo que fica muito chata quando perde.", "resposta": "Oi?! Não sou uma criança, sei jogar! Só não gosto de entregar a vitória de graça!" },
+        ]
+      },
+      {
+        "fala": "Você é uma pessoa competitiva ou prefere evitar qualquer tipo de disputa?",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Gosto de competir, principalmente quando todo mundo está se divertindo!", "resposta": "É ISSO! Uma competição saudável! Acho que vamos nos dar MUITO bem!" },
+          { "qualidade": "Regular", "texto": "Depende da situação. Não gosto de levar tudo tão a sério.", "resposta": "Claro, nem tudo precisa ser uma competição, temos que saber equilibrar." },
+          { "qualidade": "Ruim",    "texto": "Prefiro não competir. Não gosto de pressão.", "resposta": "Sem problemas! Cada pessoa tem seu próprio ritmo." },
+          { "qualidade": "Pessimo", "texto": "Você parece gostar demais de ganhar. Deve ser difícil conviver com isso.", "resposta": "Ué, ser competitiva não significa que eu não saiba respeitar os outros." },
+        ]
+      },
+      {
+        "fala": "Tava pensando em passar a tarde no parque. Gosto de fazer alguma atividade ao ar livre. Você toparia?",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Claro! Podemos caminhar, jogar alguma coisa ou simplesmente aproveitar o dia.", "resposta": "FECHOU! Olha que já gostei do plano! Vai ser muito melhor do que passar o dia inteiro dentro de casa." },
+          { "qualidade": "Regular", "texto": "Talvez! Depende de como estiver o clima.", "resposta": "Hahaha, justo! Também não sou muito fã de passeios na chuva ou um sol de deixar tonto." },
+          { "qualidade": "Ruim",    "texto": "Na verdade eu prefiro sair para lugares fechados.", "resposta": "Bom, talvez possamos encontrar outra atividade que agrade nós dois." },
+          { "qualidade": "Pessimo", "texto": "Parece o planejamento de uma criança, você não tem mais nada pra fazer?", "resposta": "Uau, você realmente não sabe respeitar os gostos das outras pessoas, né?" },
+        ]
+      },
+      {
+        "fala": "Admito que eu tenho aquela mania de falar tudo o que penso, às vezes até antes de perceber HAHA!",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Pelo menos sei que nunca vou ficar sem saber o que você realmente pensa sobre mim hahaha.", "resposta": "EXATAMENTE! Comigo não tem essa de ficar adivinhando as coisas HAHA!" },
+          { "qualidade": "Regular", "texto": "Essa é uma ótima qualidade, mas algumas coisas precisam ser ditas com cuidado.", "resposta": "Toda razão! Mas as vezes minha sinceridade acaba falando mais alto." },
+          { "qualidade": "Ruim",    "texto": "Prefiro pessoas mais discretas, que pensam bastante antes de falar.", "resposta": "Hahaha, então talvez você precise de um pouquinho mais de paciência comigo!" },
+          { "qualidade": "Pessimo", "texto": "Isso não é sinceridade, é falta de educação.", "resposta": "EI! Eu sei respeitar os outros! Só não gosto de ficar escondendo o que penso." },
+        ]
+      }
+    ],
+    "conviteAceito": "Claro!! Vai ser DEMAIS sair com você, {apelido}!",
+    "conviteRecusado": "Vou passar o convite, mas obrigado.",
+    "palavrasChave": [
+      "correr",
+      "esporte",
+      "caminhada",
+      "jogos",
+    ],
+    "reacaoBiografia": "Vi que curte {palavra}, já consigo pensar no nosso encontro HAHA!"
+  }    
+
+
+
 
 
 
   
-]
 ]
