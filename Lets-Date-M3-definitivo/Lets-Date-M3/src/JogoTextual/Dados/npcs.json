@@ -569,5 +569,74 @@
       "academia"
     ],
     "reacaoBiografia": "Ó, {palavra} na bio! Já gostei de você, {apelido}!"
-  }
+  },
+  {
+    "id": "marina",
+    "nome": "Marina Fernanda Costa",
+    "idade": 20,
+    "genero": "Mulher",
+    "biografia": "Gosto de ler, visitar lugares tranquilos e aproveitar os pequenos momentos da vida. Busco uma conversa que faça o tempo passar sem eu perceber.",
+    "preferencias": { "roupa": "casual", "presente": "livro", "local": "cafeteria" },
+    "topicos": [
+      {
+        "fala": "Oii! Você gosta de ler? Também estou procurando por recomendações de livros hehe!",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Adoro! Principalmente histórias que fazem a gente refletir depois que acabam.", "resposta": "Sério?? Também adoro livros assim! Acho incrível quando uma história continua na nossa cabeça mesmo depois de terminar..." },
+          { "qualidade": "Regular", "texto": "Na verdade eu não leio muito, mas gostaria de começar a criar esse hábito.", "resposta": "Ahh, então podemos encontrar algum livro interessante para você! Existem histórias para todos os gostos." },
+          { "qualidade": "Ruim",    "texto": "Acho leitura muito entediante, prefiro fazer coisas mais divertidas.", "resposta": "Hahaha, tudo bem! Cada um tem seus próprios hobbies, mas acho que você ainda não encontrou o livro certo..." },
+          { "qualidade": "Pessimo", "texto": "Ler livros é perder tempo... Você deveria procurar algo mais útil para fazer.", "resposta": "Não concordo nem um pouco com isso, ler é fundamental." }
+        ]
+      },
+      {
+        "fala": "To pensando em visitar uma cafeteria nova neste fim de semana. Você gosta desses lugares?",
+        "opcoes": [
+          { "qualidade": "Bom", "texto": "Amo, um café gostoso e uma boa conversa são uma combinação perfeita.", "resposta": "SIM! Você me entende certinho! Já estou pensando em qual cafeteria podemos conhecer ;)" },
+          { "qualidade": "Regular", "texto": "Vou muito pouco, mas foram lugares muito agradáveis.", "resposta": "São mesmo! Principalmente quando encontramos um lugar aconchegante com um café bem gostoso." },
+          { "qualidade": "Ruim", "texto": "Prefiro tomar café em casa. Não vejo muita graça nesses lugares.", "resposta": "Também gosto de ficar em casa, mas às vezes mudar um pouquinho de ambiente faz bem." },
+          { "qualidade": "Pessimo", "texto": "Que programa sem graça. Você não sabe se divertir?", "resposta": "Bom, eu gosto de coisas simples, não acho que isso seja motivo para julgamento." }
+        ]
+      },
+      {
+        "fala": "Qual tipo de música você costuma ouvir quando quer relaxar?",
+        "opcoes": [
+          { "qualidade": "Bom", "texto": "Gosto de músicas acústicas e melodias mais tranquilas. Ajudam a esquecer os problemas da vida.", "resposta": "Ohh que coincidência! Tenho várias playlists assim, acho que poderíamos trocar algumas músicas." },
+          { "qualidade": "Regular", "texto": "Escuto um pouco de tudo, depende bastante do meu humor no momento.", "resposta": "Hahaha, sou um pouco assim também! Não consigo ouvir sempre as mesmas coisas." },
+          { "qualidade": "Ruim", "texto": "Só escuto músicas agitadas, se não fico entediado.", "resposta": "Ahh, entendi! Acho que nossas playlists seriam bem diferentes então." },
+          { "qualidade": "Pessimo", "texto": "Que pergunta boba. Música é tudo igual.", "resposta": "Definitivamente não concordo com você..." }
+        ]
+      },
+      {
+        "fala": "Se você pudesse passar um dia inteiro fazendo qualquer coisa, sem se preocupar com horários ou obrigações, como seria?",
+        "opcoes": [
+          { "qualidade": "Bom", "texto": "Acho que eu começaria tomando um café, passearia por algum lugar e terminaria o dia na companhia de alguém que eu goste...", "resposta": "Aaaah, esse seria um dia perfeito! Acho que não precisamos de planos muito elaborados para aproveitar o dia hehe" },
+          { "qualidade": "Regular", "texto": "Ficaria em casa descansando, assistindo alguma coisa e aproveitando meu tempo livre.", "resposta": "Hahaha, também é uma ótima opção! Tem vezes que só preciso de um dia calmo e sem preocupações." },
+          { "qualidade": "Ruim", "texto": "Faria alguma coisa mais emocionante, quem sabe aproveitar o tempo livre pra curtir uma festa.", "resposta": "Legal!! Cada pessoa tem uma ideia diferente do que seria um dia perfeito." },
+          { "qualidade": "Pessimo", "texto": "Um dia inteiro sem obrigações seria desperdiçado. Não gosto dessa ideia de ficar sem fazer nada útil.", "resposta": "Mas descansar também é importante... não precisamos ser produtivos o tempo todo." },
+        ]
+      },
+      {
+        "fala": "Sempre fico um pouquinho triste quando termino um livro MUITO bom. Parece que estou me despedindo de pessoas que conheci de verdade hahaha",
+        "opcoes": [
+          { "qualidade": "Bom", "texto": "Sei exatamente como é! Quando a história é boa demais só dá vontade de esquecer tudo e começar a ler de novo.", "resposta": "SIMM! Hahaha! Às vezes queria poder apagar minha memória só para sentir aquela emoção pela primeira vez outra vez!" },
+          { "qualidade": "Regular", "texto": "Nunca senti isso, mas consigo entender o carinho que você cria pelos personagens.", "resposta": "É uma sensação meio difícil de explicar, mas fico feliz que consiga me entender!" },
+          { "qualidade": "Ruim", "texto": "Quando termino um livro, simplesmente procuro outro. Não vejo motivo para ficar triste.", "resposta": "Hahaha, acho que você consegue seguir em frente bem mais rápido do que eu! Ou talvez nunca tenha se apaixonado tanto por uma história." },
+          { "qualidade": "Pessimo", "texto": "Você sabe que esses personagens nem existem de verdade, né?", "resposta": "Claro que sei! Mas isso não significa que não possamos nos apegar às suas histórias de vida..." },
+        ]
+      }   
+    ],
+    "conviteAceito": "Simm, eu vou adorar {apelido}!",
+    "conviteRecusado": "Obrigado, {apelido}, mas acho que não somos tão compatíveis...",
+    "palavrasChave": [
+      "livro",
+      "café",
+      "cafeteria",
+      "ler",
+    ],
+    "reacaoBiografia": "Gostei de ler \"{palavra}\" na bio! Acho que já temos algo em comum..."
+  },
+
+
+
+  
+]
 ]
