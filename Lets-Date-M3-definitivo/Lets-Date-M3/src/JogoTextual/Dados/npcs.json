@@ -697,8 +697,67 @@
       "jogos",
     ],
     "reacaoBiografia": "Vi que curte {palavra}, já consigo pensar no nosso encontro HAHA!"
-  }    
+  },
+  {
+    "id": "isabella",
+    "nome": "Isabella Augusta",
+    "idade": 37,
+    "genero": "Mulher",
+    "biografia": "Fotógrafa profissional, trabalho há muitos anos registrando histórias através das minhas lentes. Adoro conhecer lugares novos, fotografar pessoas e capturar aqueles momentos que passam despercebidos pela maioria.",
+    "preferencias": { "roupa": "elegante", "presente": "flores", "local": "restaurante" },
+    "topicos": [
+      {
+        "fala": "Trabalho com fotografia a tanto tempo, e mesmo assim fico encantada quando consigo capturar uma imagem realmente especial...",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Deve ser incrível conseguir transformar momentos comuns em lembranças que duram para sempre.", "resposta": "Exatamente o que me encanta! Uma fotografia pode guardar sentimentos que não conseguimos expressar em palavras." },
+          { "qualidade": "Regular", "texto": "Parece uma profissão interessante, consigo entender o seu amor.", "resposta": "Ainda existem dias bastante cansativos, mas quando vejo o resultado do trabalho, tudo volta a valer a pena, sabe?" },
+          { "qualidade": "Ruim",    "texto": "Hoje em dia qualquer celular tira fotos boas, não parece ser tão difícil assim.", "resposta": "De fato, a tecnologia realmente ajuda bastante, mas existe muito mais neste processo que apenas o ato de tirar a foto." },
+          { "qualidade": "Pessimo", "texto": "Não consigo entender como alguém consegue transformar tirar fotos em uma profissão.", "resposta": "Fotografia exige estudo, técnica e dedicação. É um trabalho como qualquer outro." },
+        ]
+      },
+      {
+        "fala": "Tenho uma verdadeira paixão por gastronomia. Sempre que viajo, tento experimentar o máximo de pratos típicos da região que posso, é uma experiência sem igual.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Bom, eu adoro comer também, haha! Acho que conhecer a culinária local faz parte da viagem.", "resposta": "Hahaha sim! Às vezes escolho meu próximo destino só pela comida!", "dica": "Isabela adoraria visitar um restaurante!" },
+          { "qualidade": "Regular", "texto": "Gosto de experimentar coisas novas, mas geralmente prefiro pratos que já conheço.", "resposta": "Compreensível! Aproveitar o conforte é muito bom, nem sempre estamos dispostos a arriscar." },
+          { "qualidade": "Ruim",    "texto": "Na verdade, sou bastante seletivo com comida. Não me dou muito bem viajando para lugares tão diferentes.", "resposta": "Bom, infelizmente isso te faz perder experiências únicas e deliciosas." },
+          { "qualidade": "Pessimo", "texto": "Acho besteira gastar dinheiro com restaurantes diferentes só para experimentar comida.", "resposta": "Isso faz parte da experiência cultural também. Não é apenas sobre comer, mas sobre conhecer outras tradições." },
+        ]
+      },
+      {
+        "fala": "Ultimamente tento aproveitar mais meus finais de semana, sem ficar pensando tanto nas obrigações da semana seguinte. Mas falar é muito mais fácil.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Gosto de descansar, mas sempre acabo pensando nas coisas que preciso resolver.", "resposta": "Conheço bem essa sensação! Às vezes nossa cabeça simplesmente não sabe tirar folga, não é?" },
+          { "qualidade": "Regular", "texto": "A vida não pode ser só trabalho e responsabilidades.", "resposta": "Exatamente! Hoje consigo entender isso, apenas me falta a prática de aproveitar o tempo livre." },
+          { "qualidade": "Ruim",    "texto": "Prefiro adiantar minhas obrigações durante o fim de semana para ficar tranquilo depois.", "resposta": "Organização é realmente ideal em qualquer área, mas cuidado para não transformar todos os seus dias em dias de trabalho!" },
+          { "qualidade": "Pessimo", "texto": "Não entendo essa necessidade de descansar tanto. Existem responsabilidades a cumprir.", "resposta": "Isso é mais do que óbvio! Mas cuidar de si deve ser uma responsabilidade igualmente importante." },
+        ]
+      },
+      {
+        "fala": "Recentemente visitei uma galeria de fotografia incrível! Foi inspirador, encontrei trabalhos de tantos artistas com estilos completamente diferentes, saí de lá ansiosa para usar a câmera.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Deve ter sido incrível! Gosto muito de lugares onde podemos conhecer diferentes formas de arte.", "resposta": "Maravilhoso! Cada artista tinha uma maneira única de enxergar o mundo. Seria uma ótima experiência para um encontro..." },
+          { "qualidade": "Regular", "texto": "Parece interessante. Não costumo visitar galerias, mas gostaria de conhecer uma.", "resposta": "Deveria experimentar! Você não precisa entender de fotografia para ter sua própria interpretação da obra." },
+          { "qualidade": "Ruim",    "texto": "Acho que ficaria entediado em uma galeria. Prefiro passeios mais movimentados.", "resposta": "Até consigo entender, nem todo mundo gosta desse tipo de passeio. Mas, acho que você poderia se surpreender." },
+          { "qualidade": "Pessimo", "texto": "Não vejo muita graça em ficar olhando fotografias penduradas na parede.", "resposta": "Essas obras contas histórias. Mas tudo bem, talvez você ainda não tenha encontrado uma exposição que desperte seu interesse." },
+        ]
+      },
+      {
+        "fala": "Nos meus dias de folga, gosto de deixar a câmera de lado, experimentar um restaurante novo ou qualquer lugar diferente. Mas ainda é difícil não usar o celular para fotografar tudo haha",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Nem sempre conseguimos controlar nossos hábitos hahaha. Eu também gosto de registrar momentos especiais.", "resposta": "Hahaha, é verdade! Acho que algumas coisas simplesmente chamam nossa atenção, como uma paisagem bonita ou um belo jardim florido.", "dica": "Isabela adoraria receber flores." },
+          { "qualidade": "Regular", "texto": "Prefiro aproveitar meus dias livres em casa, descansando tranquilamente.", "resposta": "Valorizo muito esses momentos, principalmente de uma semana movimentada, às vezes tudo que precisamos é descansar mesmo." },
+          { "qualidade": "Ruim",    "texto": "Não sou muito de frequentar restaurantes. Acho mais agradável comer em casa.", "resposta": "Comida cadeira tem um grande charme, principalmente quando é preparada com carinho. Ainda me falta praticar esta habilidade." },
+          { "qualidade": "Pessimo", "texto": "Não vejo problema em trabalhar um pouco nos dias de folga também.", "resposta": "Isso parece nada saudável, você deveria repensar no que tem feito com seu suposto tempo de descanso." },
+        ]
+      }
 
+
+
+
+
+        
+    ]
 
 
 
