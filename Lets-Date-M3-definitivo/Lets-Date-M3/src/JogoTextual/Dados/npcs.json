@@ -283,7 +283,6 @@
     "nome": "Thiago Sato",
     "idade": 24,
     "genero": "Homem",
-    "personalidade": "nerd",
     "biografia": "Vivendo intensamente como programador de dia e mestre de RPG à noite. Coleciono jogos de tabuleiro e conheço todos os lugares da cidade que têm wi-fi grátis.",
     "preferencias": { "roupa": "casual", "presente": "jogo-tabuleiro", "local": "parque" },
     "topicos": [
@@ -315,15 +314,6 @@
         ]
       },
       {
-        "fala": "Po, tem dias em que meu código simplesmente não funciona e eu passo horas procurando um erro que estava bem na minha frente HAHA",
-        "opcoes": [
-           { "qualidade": "Bom",     "texto": "Pelo menos quando você encontra o erro, finalmente da aquela sensação maravilhosa de vitória.", "resposta": "EXATAMENTE! ^^ É quase como derrotar um chefão depois de várias tentativas. Até ganho experiência de verdade HAHAHA." },
-           { "qualidade": "Regular", "texto": "Imagino que seja frustrante, mas todo trabalho tem seus desafios.", "resposta": "Real, não da pra fugir. O segredo é ter paciência e lembrar de fazer pausas antes de começar a discutir com o computador pela décima vez no dia." },
-           { "qualidade": "Ruim",    "texto": "Não entendo como alguém consegue passar tanto tempo olhando para uma tela.", "resposta": "HAHAHA, acostumei! Mas sempre saio um pouco pra lembrar que existe um mundo fora do monitor." },
-           { "qualidade": "Pessimo", "texto": "Se você fosse realmente bom, não cometeria tantos erros.", "resposta": "OLOCO, descobrimos o primeiro programador perfeito da história! Me avisa quando inventarem um computador que nunca dá problema, por favor, mestre." }
-        ]
-      },
-      {
         "fala": "Uma das coisas que mais gosto nos parques é encontrar um cantinho tranquilo, abrir meu notebook e trabalhar ao ar livre.",
         "opcoes": [
            { "qualidade": "Bom",     "texto": "Parece uma ótima maneira de mudar de ambiente! Sair um pouco do quarto e tocar a grama.", "resposta": "HAHA! Bem assim mesmo!! Um pouco de sombra, ar fresco e wi-fi funcionando. Não preciso de muito mais que isso." },
@@ -344,6 +334,55 @@
       "anime"
     ],
     "reacaoBiografia": "Pera, {palavra} na bio?! +10 de carisma pra você, {apelido}!"
+
+    "capitulo": [
+      {
+        "nivel": 1,
+        "topicos": [
+          {
+            "fala": "Opa, {apelido}! Passei por aquele lugar onde a gente se encontrou e lembrei de ti hehe. Meu cérebro salvou aquele momento como uma memória especial HAHA.",
+            "opcoes": [
+               { "qualidade": "Bom",     "texto": "Lembro com carinho também. Inclusive, fiquei esperando você fazer o próximo convite.", "resposta": "COMO ASSIM?! HAHA! To tentando pensar em algo ainda mais divertido pra gente fazer." },
+               { "qualidade": "Regular", "texto": "Foi ótimo!! Já conseguiu descansar depois do nosso passeio?", "resposta": "HAHAHA, consegui sim! Mas já to ansioso pra nossa próxima aventura." },
+               { "qualidade": "Ruim",    "texto": "Admito que não me lembro muito haha.", "resposta": "Tudo bem, eu acho. Vamos tentar tornar a próxima mais memorável." },
+               { "qualidade": "Pessimo", "texto": "Você ainda lembra daquele dia? Eu já tinha esquecido completamente.", "resposta": "Minha memória é meio seletiva, mas algumas coisas acabam ficando guardadas..." }
+             ]
+          },
+          {
+            "fala": "Po, tem dias em que meu código simplesmente não funciona e eu passo horas procurando um erro que estava bem na minha frente HAHA",
+            "opcoes": [
+               { "qualidade": "Bom",     "texto": "Pelo menos quando você encontra o erro, finalmente da aquela sensação maravilhosa de vitória.", "resposta": "EXATAMENTE! ^^ É quase como derrotar um chefão depois de várias tentativas. Até ganho experiência de verdade HAHAHA." },
+               { "qualidade": "Regular", "texto": "Imagino que seja frustrante, mas todo trabalho tem seus desafios.", "resposta": "Real, não da pra fugir. O segredo é ter paciência e lembrar de fazer pausas antes de começar a discutir com o computador pela décima vez no dia." },
+               { "qualidade": "Ruim",    "texto": "Não entendo como alguém consegue passar tanto tempo olhando para uma tela.", "resposta": "HAHAHA, acostumei! Mas sempre saio um pouco pra lembrar que existe um mundo fora do monitor." },
+               { "qualidade": "Pessimo", "texto": "Se você fosse realmente bom, não cometeria tantos erros.", "resposta": "OLOCO, descobrimos o primeiro programador perfeito da história! Me avisa quando inventarem um computador que nunca dá problema, por favor, mestre." }
+            ]
+          }
+        ]
+      },
+      {
+        "nivel": 2,
+        "topicos": [
+          {
+            "fala": "Eeei, {apelido}! Estava pensando aqui... a gente já saiu algumas vezes e eu continuo querendo inventar mil desculpas pra te ver de novo HAHA. Pra mim é um bom sinal, não é?",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "É um ótimo sinal! Tenho pensado o mesmo haha.", "resposta": "AAAAH, então estamos na mesma página! ^^ Ainda vou fazer você jogar RPG comigo!!" },
+              { "qualidade": "Regular", "texto": "É um sinal bom sim! Tenho gostado muito de sair com você.", "resposta": "É muito bom ler isso! Gosto de como as coisas tem acontecido entre a gente, sem precisar apressar demais..." },
+              { "qualidade": "Ruim",    "texto": "Você não precisa inventar desculpas, é só chamar.", "resposta": "HAHAHA, anotado! Da próxima vez vou ser direto e já chegar com uma proposta de encontro pronta." },
+              { "qualidade": "Pessimo", "texto": "Assim vai ficar dependente de mim.", "resposta": "OLOCO HAHA! Relaxa, eu ainda tenho muitos compromissos pra me preocupar também, não vou ficar em cima." }
+            ]
+          },
+          {
+            "fala": "Eu tava organizando a minha coleção de jogos e percebi que já to pensando em quais seriam legais pra jogar contigo. Meus hobbies estão começando a ganhar um novo participante favorito HEHE.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Já aviso que sou uma companhia difícil de vencer.", "resposta": "OOOH, temos alguém confiante por aqui, não é mesmo!? HAHAHA. Gostei! Mas só entre nós... acho que vou acabar prestando mais atenção em você do que no jogo." },
+              { "qualidade": "Regular", "texto": "Seria muito legal! Gosto de descobrir coisas novas com você.", "resposta": "Combinado! Te apresento meus favoritos e você me apresenta os seus. Acho que podemos fazer disso nosso próximo encontro então. ^^" },
+              { "qualidade": "Ruim",    "texto": "Você não cansa de falar sobre jogos? HAHA.", "resposta": "Pior que não canso mesmo haha. Mas não foco só nisso..." },
+              { "qualidade": "Pessimo", "texto": "Acho que prefiro passar meu tempo com você fazendo outras coisas.", "resposta": "Hmmm, vou esperar a sua proposta então! Confesso que também tenho algumas ideias de programas que não envolvem tabuleiros." }
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "rafael",
@@ -391,16 +430,7 @@
           { "qualidade": "Ruim",    "texto": "Costumo me atrasar um pouco, mas sempre chego.", "resposta": "Hm. Talvez um relógio novo seja um investimento interessante para o futuro." },
           { "qualidade": "Pessimo", "texto": "Não vejo problema em deixar alguém esperando. Se tem tempo, espera.", "resposta": "Receio que não compartilhemos da mesma visão sobre respeito. Meu tempo é valioso, e acredito que o seu também deveria ser." }
         ]
-      },
-      {
-        "fala": "Sempre achei que a maneira como alguém se apresenta diz muito mais sobre a sua personalidade do que as roupas que ela usa. A elegância está nos detalhes.",
-        "opcoes": [
-          { "qualidade": "Bom",     "texto": "Elegância tem muito mais a ver com postura, educação e atitude do outro do que com as roupas que ele escolhe usar.", "resposta": "Isso, exato. Uma pessoa pode vestir o traje da marca mais cara possível e ainda assim não ter a menor elegância. É o conjunto das atitudes que realmente fazem a diferença." },
-          { "qualidade": "Regular", "texto": "Acho que as roupas também ajudam a expressar quem somos, mas não contam a história toda.", "resposta": "Uma observação interessante. Acredito que a aparência seja apenas a introdução daquilo que você realmente é; no fim, é a personalidade que determina se vale a pena continuar a interação." },
-          { "qualidade": "Ruim",    "texto": "Nunca pensei muito nisso. Para mim, basta estar confortável.", "resposta": "Estar confortável é muito importante, naturalmente. Mas os pequenos gestos de consideração e cuidado também dizem bastante sobre alguém." },
-          { "qualidade": "Pessimo", "texto": "Acredito que o que mais importa é estar bem vestido.", "resposta": "Curioso... como demostrei, penso exatamente o contrário. Um bom traje pode impressionar por alguns minutos, mas dificilmente sustenta uma personalidade vazia, sem graça." }
-        ]
-      }     
+      }    
     ],
     "conviteAceito": "Será um prazer, {apelido}. Deixe a carta de vinhos comigo.",
     "conviteRecusado": "Agradeço, {apelido}, mas prefiro declinar.",
@@ -411,7 +441,56 @@
       "viagem",
       "educacao"
     ],
-    "reacaoBiografia": "Vi que você aprecia {palavra}, {apelido}. Temos um bom ponto de partida."
+    "reacaoBiografia": "Vi que você aprecia {palavra}, {apelido}. Temos um bom ponto de partida.",
+    
+    "capitulo": [
+      {
+        "nivel": 1,
+        "topicos": [
+          {
+            "fala": "Olá, {apelido}. Confesso que nosso último encontro me deixou me deixou bastante interessado em você, e espero que tenha sido recíproco. Diga-me, pensando em repetir a experiência?",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "É claro. Adoraria sair com você novamente.", "resposta": "Excelente. Gosto de pessoas que sabem expressar o que desejam. Posso pensar em um restaurante que certamente lhe agradará." },
+              { "qualidade": "Regular", "texto": "Foi muito agradável. Acho que podemos nos conhecer um pouco mais.", "resposta": "Naturalmente, {apelido}. Acredito que conhecer alguém seja um processo que merece tempo e atenção. Não há objeções quanto isso." },
+              { "qualidade": "Ruim",    "texto": "Talvez, se você parar de ser tão formal comigo.", "resposta": "Hm. Tenho certa dificuldade em abandonar os velhos hábitos, mas posso fazer um esforço. Afinal, não estamos em uma audiência." },
+              { "qualidade": "Pessimo", "texto": "Não sei. Achei você um pouco convencido no nosso encontro.", "resposta": "Bastante direta sua observação. Não posso dizer que concordo, mas aprecio a sinceridade. Talvez tenha deixado uma impressão equivocada." }
+            ]
+          },
+          {
+            "fala": "Sempre achei que a maneira como alguém se apresenta diz muito mais sobre a sua personalidade do que as roupas que ela usa. A elegância está nos detalhes.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Elegância tem muito mais a ver com postura, educação e atitude do outro do que com as roupas que ele escolhe usar.", "resposta": "Isso, exato. Uma pessoa pode vestir o traje da marca mais cara possível e ainda assim não ter a menor elegância. É o conjunto das atitudes que realmente fazem a diferença." },
+              { "qualidade": "Regular", "texto": "Acho que as roupas também ajudam a expressar quem somos, mas não contam a história toda.", "resposta": "Uma observação interessante. Acredito que a aparência seja apenas a introdução daquilo que você realmente é; no fim, é a personalidade que determina se vale a pena continuar a interação." },
+              { "qualidade": "Ruim",    "texto": "Nunca pensei muito nisso. Para mim, basta estar confortável.", "resposta": "Estar confortável é muito importante, naturalmente. Mas os pequenos gestos de consideração e cuidado também dizem bastante sobre alguém." },
+              { "qualidade": "Pessimo", "texto": "Acredito que o que mais importa é estar bem vestido.", "resposta": "Curioso... como demostrei, penso exatamente o contrário. Um bom traje pode impressionar por alguns minutos, mas dificilmente sustenta uma personalidade vazia, sem graça." }
+            ]
+          }
+        ]
+      },
+      {
+        "nivel": 2,
+        "topicos": [
+          {
+            "fala": "Como vai, {apelido}? Preciso lhe dizer, nossos últimos encontros tornaram minhas noites consideravelmente mais interessantes. Admito que mesmo não gostando de grandes mudanças na rotina, você tem me feito abrir algumas exceções.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Você ainda fala comigo formalmente? Haha. Também gosto muito de estar com você.", "resposta": "Parece que não consigo evitar. Mas, se serve de consolo, tenho me sentido bastante à vontade na sua companhia. Até mais do que esperava." },
+              { "qualidade": "Regular", "texto": "Isso é ótimo, pois eu também estou gostando bastante de estar com você.", "resposta": "Talvez eu devesse deixar de lado minha agenda por algumas horas e simplesmente aproveitar sua companhia. Quem sabe, jantar novamente essa semana." },
+              { "qualidade": "Ruim",    "texto": "Exceções à rotina? Espero que não se arrependa disso depois.", "resposta": "Se estivesse me arrependendo, certamente não estaria procurando uma oportunidade para vê-lo novamente. Não tire conclusões precipitadas, {apelido}." },
+              { "qualidade": "Pessimo", "texto": "Não gosto muito dessa ideia de ficar mudando a rotina por alguém.", "resposta": "Acredito que certas companhias justifiquem algumas mudanças. Talvez simplesmente tenhamos perspectivas diferentes." }
+            ]
+          },
+          {
+            "fala": "Você vai rir, {apelido}, mas hoje estive procurando aquele restaurante que você mencionou casualmente outro dia. Acredito que vou precisar de uma segunda opinião para escolher o prato também.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Isso é uma desculpa para me chamar pra sair? Porque funcionou.", "resposta": "Ora, fico satisfeito que tenha percebido. Desta vez, deixo você escolher a sobremesa." },
+              { "qualidade": "Regular", "texto": "Haha, posso ajudar! Você costuma ser tão indeciso assim?", "resposta": "Raramente. Mas algumas decisões ficam mais interessantes quando compartilhadas, não acha?" },
+              { "qualidade": "Ruim",    "texto": "Você não consegue escolher um restaurante sozinho?", "resposta": "Consigo perfeitamente. Apenas achei que seria mais agradável conhecer aquele lugar na sua companhia." },
+              { "qualidade": "Pessimo", "texto": "Espero que não esteja esperando que eu escolha tudo por você.", "resposta": "Não se preocupe, não pretendo delegar toda a responsabilidade de planejamento. Apenas queria uma boa desculpa para sairmos novamente." }
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bruno",
