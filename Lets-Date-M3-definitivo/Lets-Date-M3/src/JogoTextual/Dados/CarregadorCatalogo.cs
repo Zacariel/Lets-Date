@@ -100,9 +100,21 @@ namespace JogoTextual.Dados
             if (catalogo.Encontro.Roupas.Count == 0) problemas.Add("encontro.json precisa de pelo menos uma roupa.");
             if (catalogo.Encontro.Locais.Count == 0) problemas.Add("encontro.json precisa de pelo menos um local.");
 
+                      // Personalidades conhecidas = todas as que aparecem em "gostam" ou "odeiam" de algum presente.
+            var personalidades = new HashSet<string>(catalogo.Itens.SelectMany(i => i.Gostam.Concat(i.Odeiam)));
+
             foreach (var npc in catalogo.Npcs)
             {
                 string nome = string.IsNullOrWhiteSpace(npc.Nome) ? npc.Id : npc.Nome;
+
+                if (!string.IsNullOrWhiteSpace(npc.Personalidade) && !personalidades.Contains(npc.Personalidade))
+                    problemas.Add($"NPC \"{nome}\": a personalidade \"{npc.Personalidade}\" não aparece em nenhum presente de itens.json.");
+                if (!string.IsNullOrWhiteSpace(npc.PresenteSurpresa))
+                {
+                    var surpresa = catalogo.BuscarItem(npc.PresenteSurpresa);
+                    if (surpresa == null || surpresa.Categoria != CategoriaItem.Presente)
+                        problemas.Add($"NPC \"{nome}\": o presente surpresa \"{npc.PresenteSurpresa}\" não é um presente de itens.json.");
+                }
 
                 if (string.IsNullOrWhiteSpace(npc.Id)) problemas.Add($"NPC \"{nome}\" está sem id.");
                 if (string.IsNullOrWhiteSpace(npc.Nome)) problemas.Add($"NPC \"{npc.Id}\" está sem nome.");
