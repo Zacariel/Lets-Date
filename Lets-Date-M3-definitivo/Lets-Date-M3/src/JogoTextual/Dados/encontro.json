@@ -17,6 +17,6 @@
     { "id": "cinema",      "nome": "Cinema",        "descricao": "sessão dupla com pipoca grande" },
     { "id": "cafeteria",   "nome": "Cafeteria",     "descricao": "ainda mais calmo no fim do dia" },
     { "id": "balada",      "nome": "Balada",        "descricao": "uma festa animada com bastante bebida e música alta" },
-    { "id": "casadeshow",  "nome": "Casa de Shows", "descricao": "som artistas independentes e cerveja gelada pra noite"}
+    { "id": "casa-show",  "nome": "Casa de Shows", "descricao": "som artistas independentes e cerveja gelada pra noite"}
   ]
 }
