@@ -21,11 +21,13 @@ Você usa um aplicativo de encontros nos dias que antecedem o Dia dos Namorados.
 
 ## Como jogar
 
-### Opção 1: executável (sem instalar nada)
+### Opção 1: pasta Jogo (mais fácil)
 
-1. Baixe o `LetsDate-Windows.zip` (na página do itch.io ou em *Releases* aqui no GitHub).
-2. Extraia o zip numa pasta.
-3. Abra o `LetsDate.exe`. A pasta `Dados` precisa ficar junto dele.
+1. Baixe o projeto: botão verde **Code → Download ZIP**, aqui no GitHub.
+2. Extraia o zip e entre na pasta **`Jogo`**.
+3. Dê dois cliques em **`Jogar.bat`**.
+
+O jogo precisa do **.NET Runtime 9 ou mais novo**. Se ele não estiver instalado, o `Jogar.bat` avisa e abre a página de download: https://dotnet.microsoft.com/download/dotnet/9.0 (escolha ".NET Runtime").
 
 ### Opção 2: pelo código
 
@@ -41,20 +43,15 @@ dotnet run --project src/JogoTextual
 
 Se os acentos aparecerem errados no CMD, use o **Windows Terminal** ou rode `chcp 65001` antes.
 
-### Gerar o executável
+### Atualizar a pasta Jogo
 
-Na raiz do repositório, dê dois cliques em **`gerar-executavel.bat`**. Ele:
-
-1. baixa a versão mais nova do GitHub (`git pull`);
-2. roda os testes (se algum falhar, para por aí);
-3. gera o `LetsDate.exe` na pasta `executavel`;
-4. cria o `LetsDate-Windows.zip`, pronto para enviar.
-
-O executável inclui o .NET, então quem for jogar não precisa instalar nada. Se preferir fazer à mão, na pasta do projeto:
+Depois de mudar o código ou os JSON, gere a pasta de novo. Na pasta `Lets-Date-M3-definitivo\Lets-Date-M3`:
 
 ```powershell
-dotnet publish src\JogoTextual\JogoTextual.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o executavel
+dotnet publish src\JogoTextual\JogoTextual.csproj -c Release -p:UseAppHost=false -p:DebugType=none -o ..\..\Jogo
 ```
+
+Isso atualiza o `LetsDate.dll` e a pasta `Dados` dentro de `Jogo`. O `Jogar.bat` e o `COMO JOGAR.txt` continuam lá.
 
 ## Testes automatizados
 
