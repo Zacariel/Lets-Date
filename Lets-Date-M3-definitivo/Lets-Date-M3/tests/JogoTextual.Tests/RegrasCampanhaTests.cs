@@ -25,11 +25,11 @@ namespace JogoTextual.Tests
         }
 
         [Fact]
-        public void Medio_ChegaNoDiaDosNamoradosDepoisDeSeteDias_ENaoPassaDele()
+        public void Medio_ChegaNoDiaDosNamoradosDepoisDeTresDias_ENaoPassaDele()
         {
             Campanha campanha = RegrasCampanha.Nova(Dificuldade.Medio);
 
-            for (int i = 0; i < 7; i++)
+            for (int i = 0; i < 3; i++)
             {
                 Assert.False(campanha.EhDiaDosNamorados);
                 Assert.True(RegrasCampanha.AvancarDia(campanha));
@@ -37,20 +37,19 @@ namespace JogoTextual.Tests
 
             Assert.True(campanha.EhDiaDosNamorados);
             Assert.False(RegrasCampanha.AvancarDia(campanha)); // não existe dia depois do último
-            Assert.Equal(8, campanha.DiaAtual);
+            Assert.Equal(4, campanha.DiaAtual);
         }
 
         [Fact]
         public void DescreverDia_MostraQuantoFalta()
         {
-            Campanha campanha = RegrasCampanha.Nova(Dificuldade.Medio);
-            Assert.Equal("Faltam 7 dias para o Dia dos Namorados.", RegrasCampanha.DescreverDia(campanha));
+                Assert.Equal("Faltam 3 dias para o Dia dos Namorados.", RegrasCampanha.DescreverDia(campanha));
 
-            campanha.DiaAtual = 7;
-            Assert.Equal("Falta 1 dia para o Dia dos Namorados!", RegrasCampanha.DescreverDia(campanha));
+                campanha.DiaAtual = 3;
+                Assert.Equal("Falta 1 dia para o Dia dos Namorados!", RegrasCampanha.DescreverDia(campanha));
 
-            campanha.DiaAtual = 8;
-            Assert.Equal("Hoje é o Dia dos Namorados!", RegrasCampanha.DescreverDia(campanha));
+                campanha.DiaAtual = 4;
+                Assert.Equal("Hoje é o Dia dos Namorados!", RegrasCampanha.DescreverDia(campanha));
         }
 
         [Theory]
