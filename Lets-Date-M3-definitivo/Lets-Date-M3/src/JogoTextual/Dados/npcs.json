@@ -45,6 +45,7 @@
       "trilha"
     ],
     "reacaoBiografia": "AAAH vi na sua bio que você curte {palavra}!! Já ganhou pontos comigo, {apelido} ^^",
+    
     "capitulos": [
       {
         "nivel": 1,
@@ -57,53 +58,19 @@
           {
             "fala": "Oi {apelido}... desculpa a demora pra responder. A Pipoca, minha cachorrinha mais velha, ficou doente essa semana e eu tô bem abalada.",
             "opcoes": [
-              {
-                "qualidade": "Bom",
-                "texto": "Poxa, Maria... quer me contar como ela tá? Tô aqui pra ouvir.",
-                "resposta": "Obrigada, de verdade. Ela tem 14 anos, cresceu junto comigo... É estranho estudar veterinária e mesmo assim me sentir tão impotente.",
-                "dica": "Maria anda abalada: um passeio tranquilo no parque faria bem a ela."
-              },
-              {
-                "qualidade": "Regular",
-                "texto": "Vai dar tudo certo, ela é forte!",
-                "resposta": "Espero que sim... obrigada, {apelido}."
-              },
-              {
-                "qualidade": "Ruim",
-                "texto": "Bora sair pra você esquecer disso!",
-                "resposta": "Não é bem algo que dá pra esquecer, sabe?"
-              },
-              {
-                "qualidade": "Pessimo",
-                "texto": "Ah, mas é só um cachorro.",
-                "resposta": "Ela não é 'só' nada. Ela é da família."
-              }
+              { "qualidade": "Bom", "texto": "Poxa, Maria... quer me contar como ela tá? Tô aqui pra ouvir.", "resposta": "Obrigada, de verdade. Ela tem 14 anos, cresceu junto comigo... É estranho estudar veterinária e mesmo assim me sentir tão impotente.", "dica": "Maria anda abalada: um passeio tranquilo no parque faria bem a ela." },
+              { "qualidade": "Regular", "texto": "Vai dar tudo certo, ela é forte!", "resposta": "Espero que sim... obrigada, {apelido}." },
+              { "qualidade": "Ruim", "texto": "Bora sair pra você esquecer disso!", "resposta": "Não é bem algo que dá pra esquecer, sabe?" },
+              { "qualidade": "Pessimo", "texto": "Ah, mas é só um cachorro.", "resposta": "Ela não é 'só' nada. Ela é da família." }
             ]
           },
           {
             "fala": "Posso te contar uma coisa boba? Eu tenho um ursinho de pelúcia com a cara da Pipoca e durmo abraçada nele hahaha",
             "opcoes": [
-              {
-                "qualidade": "Bom",
-                "texto": "Isso não é bobo, é fofo demais. Eu faria igual.",
-                "resposta": "Hehe sabia que você ia entender ^^ pelúcia é meu ponto fraco, sério. E nesses dias eu só quero roupa confortável.",
-                "dica": "Maria ama pelúcias e anda querendo roupa confortável: estilo casual."
-              },
-              {
-                "qualidade": "Regular",
-                "texto": "Haha, cada um com suas manias!",
-                "resposta": "Né? Pelo menos é uma mania fofa ^^"
-              },
-              {
-                "qualidade": "Ruim",
-                "texto": "Você não acha que tá meio velha pra isso?",
-                "resposta": "Não existe idade pra ter conforto, {apelido}."
-              },
-              {
-                "qualidade": "Pessimo",
-                "texto": "Que coisa infantil.",
-                "resposta": "Ok... vou guardar minhas coisas 'infantis' pra mim então."
-              }
+              { "qualidade": "Bom", "texto": "Isso não é bobo, é fofo demais. Eu faria igual.", "resposta": "Hehe sabia que você ia entender ^^ pelúcia é meu ponto fraco, sério. E nesses dias eu só quero roupa confortável.", "dica": "Maria ama pelúcias e anda querendo roupa confortável: estilo casual." },
+              { "qualidade": "Regular", "texto": "Haha, cada um com suas manias!", "resposta": "Né? Pelo menos é uma mania fofa ^^" },
+              { "qualidade": "Ruim", "texto": "Você não acha que tá meio velha pra isso?", "resposta": "Não existe idade pra ter conforto, {apelido}." },
+              { "qualidade": "Pessimo", "texto": "Que coisa infantil.", "resposta": "Ok... vou guardar minhas coisas 'infantis' pra mim então." }
             ]
           }
         ]
@@ -119,53 +86,19 @@
           {
             "fala": "{apelido}!!! A Pipoca melhorou!!! E eu queria te agradecer... você foi a única pessoa que perguntou dela todo dia ^^",
             "opcoes": [
-              {
-                "qualidade": "Bom",
-                "texto": "Que notícia boa! Eu fiquei torcendo de verdade por vocês duas.",
-                "resposta": "Você é diferente, sabia? Domingo a ONG vai fazer uma feira de adoção na praia... quer ir comigo? Vou de tênis e tudo, já aviso hehe",
-                "dica": "Maria quer ir à feira de adoção na praia, de roupa esportiva."
-              },
-              {
-                "qualidade": "Regular",
-                "texto": "Fico feliz! Agora você pode relaxar.",
-                "resposta": "Sim, finalmente consigo respirar!"
-              },
-              {
-                "qualidade": "Ruim",
-                "texto": "Ah, legal. Mudando de assunto...",
-                "resposta": "Ah... tá. Pode falar."
-              },
-              {
-                "qualidade": "Pessimo",
-                "texto": "Achei que você ia parar de falar dela agora.",
-                "resposta": "Nossa. Acho que me enganei sobre você."
-              }
+              { "qualidade": "Bom", "texto": "Que notícia boa! Eu fiquei torcendo de verdade por vocês duas.", "resposta": "Você é diferente, sabia? Domingo a ONG vai fazer uma feira de adoção na praia... quer ir comigo? Vou de tênis e tudo, já aviso hehe", "dica": "Maria quer ir à feira de adoção na praia, de roupa esportiva." },
+              { "qualidade": "Regular", "texto": "Fico feliz! Agora você pode relaxar.", "resposta": "Sim, finalmente consigo respirar!" },
+              { "qualidade": "Ruim", "texto": "Ah, legal. Mudando de assunto...", "resposta": "Ah... tá. Pode falar." },
+              { "qualidade": "Pessimo", "texto": "Achei que você ia parar de falar dela agora.", "resposta": "Nossa. Acho que me enganei sobre você." }
             ]
           },
           {
             "fala": "Posso ser sincera? Eu tenho medo de me apegar. Da última vez que eu namorei, a pessoa sumiu do nada.",
             "opcoes": [
-              {
-                "qualidade": "Bom",
-                "texto": "Obrigado por confiar isso em mim. Não vou sumir, e a gente pode ir no seu ritmo.",
-                "resposta": "...Ok. Acho que eu acredito em você, {apelido}. Ah, e se for me levar um docinho, chocolate é meu vício secreto hehe",
-                "dica": "Maria confessou que é viciada em chocolate."
-              },
-              {
-                "qualidade": "Regular",
-                "texto": "Relaxa, o passado ficou pra trás.",
-                "resposta": "É... fácil falar, né? Mas obrigada."
-              },
-              {
-                "qualidade": "Ruim",
-                "texto": "Acontece, todo mundo já levou um ghosting.",
-                "resposta": "Eu sei que acontece. Não deixa de doer."
-              },
-              {
-                "qualidade": "Pessimo",
-                "texto": "Talvez a pessoa tenha sumido por algum motivo, né?",
-                "resposta": "Uau. Valeu pela empatia, {apelido}."
-              }
+              { "qualidade": "Bom", "texto": "Obrigado por confiar isso em mim. Não vou sumir, e a gente pode ir no seu ritmo.", "resposta": "...Ok. Acho que eu acredito em você, {apelido}. Ah, e se for me levar um docinho, chocolate é meu vício secreto hehe", "dica": "Maria confessou que é viciada em chocolate." },
+              { "qualidade": "Regular", "texto": "Relaxa, o passado ficou pra trás.", "resposta": "É... fácil falar, né? Mas obrigada." },
+              { "qualidade": "Ruim", "texto": "Acontece, todo mundo já levou um ghosting.", "resposta": "Eu sei que acontece. Não deixa de doer." },
+              { "qualidade": "Pessimo", "texto": "Talvez a pessoa tenha sumido por algum motivo, né?", "resposta": "Uau. Valeu pela empatia, {apelido}." }
             ]
           }
         ]
