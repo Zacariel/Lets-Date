@@ -29,7 +29,7 @@ namespace JogoTextual.Telas
                 }
             }
 
-            RegrasDia.GuardarConversas(c.Salvos, c.Partida)
+            RegrasDia.GuardarConversas(c.Salvos, c.Partida);
             RegrasCampanha.AvancarDia(campanha);
             c.Salvar();
 
