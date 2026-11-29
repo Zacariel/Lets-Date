@@ -13,6 +13,8 @@ namespace JogoTextual.Interface
 
         private readonly TextWriter _saida;
         private readonly bool _usarConsoleReal;
+                /// Milissegundos entre cada letra nas falas e narrações. Começa em 0 (instantâneo) para não afetar os testes.
+        public int VelocidadeTexto { get; set; } = 0;
 
         public SaidaConsole(TextWriter? saida = null)
         {
@@ -59,10 +61,16 @@ namespace JogoTextual.Interface
 
         public void Narracao(string texto) => Colorido(ConsoleColor.DarkGray, () => _saida.WriteLine(texto));
 
+             public void Narracao(string texto, bool devagar = true)
+        {
+            if (devagar) Colorido(ConsoleColor.DarkGray, () => EscreverDevagar(texto));
+            else Colorido(ConsoleColor.DarkGray, () => _saida.WriteLine(texto));
+        }
+
         public void Fala(string quem, string texto)
         {
             Colorido(ConsoleColor.Magenta, () => _saida.Write($"{quem}: "));
-            _saida.WriteLine($"\"{texto}\"");
+            EscreverDevagar($"\"{texto}\"");
         }
 
         public void OpcaoInvalida() => Erro(MensagemOpcaoInvalida);
@@ -87,6 +95,24 @@ namespace JogoTextual.Interface
             }
         }
 
+                /// Escreve o texto letra por letra, com uma pausa entre elas (efeito máquina de escrever).
+        private void EscreverDevagar(string texto)
+        {
+            if (VelocidadeTexto <= 0)
+            {
+                _saida.WriteLine(texto);
+                return;
+            }
+
+            foreach (char letra in texto)
+            {
+                _saida.Write(letra);
+                _saida.Flush();
+                Thread.Sleep(VelocidadeTexto);
+            }
+            _saida.WriteLine();
+        }
+        
         private void Colorido(ConsoleColor cor, Action escrever)
         {
             if (_usarConsoleReal) Console.ForegroundColor = cor;
