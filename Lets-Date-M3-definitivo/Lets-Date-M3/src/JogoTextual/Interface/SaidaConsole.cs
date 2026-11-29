@@ -95,6 +95,20 @@ namespace JogoTextual.Interface
             }
         }
 
+        
+        private void Colorido(ConsoleColor cor, Action escrever)
+        {
+            if (_usarConsoleReal) Console.ForegroundColor = cor;
+            escrever();
+            if (_usarConsoleReal) Console.ResetColor();
+        }
+
+        private static string Centralizar(string texto, int largura)
+        {
+            if (texto.Length >= largura) return texto.Substring(0, largura);
+            int esquerda = (largura - texto.Length) / 2;
+            return texto.PadLeft(texto.Length + esquerda).PadRight(largura);
+        }
              
     }
 }
