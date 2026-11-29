@@ -69,6 +69,17 @@ namespace JogoTextual.Dominio
         /// Capítulos da história (opcional).
         public List<CapituloNpc> Capitulos { get; set; } = new List<CapituloNpc>();
 
+        
+        /// Personalidade do NPC (ex.: "sofisticado"). Os presentes de itens.json dizem quais personalidades
+        /// gostam ou odeiam deles. Fica no NPC (e não nas preferências) para valer em todos os capítulos.
+        public string Personalidade { get; set; } = string.Empty;
+
+        /// Opcional: "quebra de personalidade". Um presente que não combina com o NPC, mas que ele ama mesmo assim.
+        public string? PresenteSurpresa { get; set; }
+
+        /// Opcional: o que o NPC fala quando ganha o presente surpresa. Aceita {apelido}.
+        public string? ReacaoSurpresa { get; set; }
+
         ///  palavras que, se aparecerem na biografia do jogador, dão +10 de interesse.
         public List<string> PalavrasChave { get; set; } = new List<string>();
 
@@ -97,6 +108,10 @@ namespace JogoTextual.Dominio
         public int Preco { get; set; }
         public TipoEfeito Efeito { get; set; } = TipoEfeito.Nenhum;
         public int ValorEfeito { get; set; }
+        
+        /// Só para presentes: personalidades que gostam e que odeiam este item.
+        public List<string> Gostam { get; set; } = new List<string>();
+        public List<string> Odeiam { get; set; } = new List<string>();
     }
 
     /// Roupa ou local escolhidos na fase de encontro.
