@@ -95,36 +95,6 @@ namespace JogoTextual.Interface
             }
         }
 
-                /// Escreve o texto letra por letra, com uma pausa entre elas (efeito máquina de escrever).
-        private void EscreverDevagar(string texto)
-        {
-            if (VelocidadeTexto <= 0)
-            {
-                _saida.WriteLine(texto);
-                return;
-            }
-
-            foreach (char letra in texto)
-            {
-                _saida.Write(letra);
-                _saida.Flush();
-                Thread.Sleep(VelocidadeTexto);
-            }
-            _saida.WriteLine();
-        }
-        
-        private void Colorido(ConsoleColor cor, Action escrever)
-        {
-            if (_usarConsoleReal) Console.ForegroundColor = cor;
-            escrever();
-            if (_usarConsoleReal) Console.ResetColor();
-        }
-
-        private static string Centralizar(string texto, int largura)
-        {
-            if (texto.Length >= largura) return texto.Substring(0, largura);
-            int esquerda = (largura - texto.Length) / 2;
-            return texto.PadLeft(texto.Length + esquerda).PadRight(largura);
-        }
+             
     }
 }
