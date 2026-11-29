@@ -13,7 +13,19 @@
   { "id": "ingressos-show", "nome": "Ingressos de show",   "categoria": "Presente", "preco": 30, "descricao": "Dois ingressos para a banda do momento.", "gostam": ["aventureiro", "festeiro"], "odeiam": ["intelectual"] },
   { "id": "jogo-tabuleiro", "nome": "Jogo de tabuleiro",   "categoria": "Presente", "preco": 22, "descricao": "Um jogo cooperativo para jogar a dois.", "gostam": ["nerd", "aventureiro"], "odeiam": ["sofisticado"] },
 
+  { "id": "cafe-especial",    "nome": "Café especial",        "categoria": "Presente", "preco": 16, "descricao": "Pacote de grãos de uma torrefação artesanal.", "gostam": ["intelectual", "sofisticado"], "odeiam": [] },
+  { "id": "bolo-de-pote",     "nome": "Bolo de pote",         "categoria": "Presente", "preco": 9,  "descricao": "De brigadeiro, feito na hora.", "gostam": ["fofo", "festeiro"], "odeiam": ["aventureiro"] },
+  { "id": "garrafa-esportiva","nome": "Garrafa esportiva",    "categoria": "Presente", "preco": 14, "descricao": "Térmica, mantém a água gelada o dia todo.", "gostam": ["aventureiro"], "odeiam": ["sofisticado"] },
+  { "id": "disco-vinil",      "nome": "Disco de vinil",       "categoria": "Presente", "preco": 28, "descricao": "Um clássico do rock em edição especial.", "gostam": ["intelectual", "aventureiro"], "odeiam": [] },
+  { "id": "card-game",        "nome": "Deck de card game",    "categoria": "Presente", "preco": 18, "descricao": "Um deck inicial de um jogo de cartas colecionáveis.", "gostam": ["nerd"], "odeiam": ["sofisticado"] },
+  { "id": "oculos-sol",       "nome": "Óculos de sol",        "categoria": "Presente", "preco": 20, "descricao": "Estilosos, para dias de praia e festa.", "gostam": ["festeiro", "aventureiro"], "odeiam": [] },
+  { "id": "caneca",           "nome": "Caneca personalizada", "categoria": "Presente", "preco": 12, "descricao": "Com uma ilustração fofa de vocês dois.", "gostam": ["fofo", "nerd"], "odeiam": ["sofisticado"] },
+  { "id": "ingressos-teatro", "nome": "Ingressos de teatro",  "categoria": "Presente", "preco": 26, "descricao": "Uma peça de drama em cartaz no centro.", "gostam": ["sofisticado", "intelectual"], "odeiam": ["festeiro"] },
+
   { "id": "energetico", "nome": "Energético da Coragem", "categoria": "Consumivel", "preco": 8,  "efeito": "Coragem",    "valorEfeito": 50, "descricao": "Recupera 50 de coragem." },
   { "id": "super-like", "nome": "Super Like",            "categoria": "Consumivel", "preco": 10, "efeito": "Interesse",  "valorEfeito": 15, "descricao": "+15 de interesse na conversa atual (uma vez por conversa)." },
-  { "id": "perfume",    "nome": "Perfume Importado",     "categoria": "Consumivel", "preco": 18, "efeito": "Satisfacao", "valorEfeito": 10, "descricao": "+10 de satisfação em um encontro." }
+  { "id": "perfume",    "nome": "Perfume Importado",     "categoria": "Consumivel", "preco": 18, "efeito": "Satisfacao", "valorEfeito": 10, "descricao": "+10 de satisfação em um encontro." },
+  { "id": "cafe-duplo",  "nome": "Café duplo",      "categoria": "Consumivel", "preco": 5, "efeito": "Coragem",    "valorEfeito": 25, "descricao": "Recupera 25 de coragem." },
+  { "id": "bala-menta",  "nome": "Bala de menta",   "categoria": "Consumivel", "preco": 4, "efeito": "Interesse",  "valorEfeito": 5,  "descricao": "+5 de interesse na conversa atual (divide o limite de 1 por conversa com o Super Like)." },
+  { "id": "flor-lapela", "nome": "Flor na lapela",  "categoria": "Consumivel", "preco": 9, "efeito": "Satisfacao", "valorEfeito": 5,  "descricao": "+5 de satisfação em um encontro (soma com o perfume)." }
 ]
