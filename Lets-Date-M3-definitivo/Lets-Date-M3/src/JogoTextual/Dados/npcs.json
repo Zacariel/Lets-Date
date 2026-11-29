@@ -1,11 +1,11 @@
-// Personagens do Let's Date! Veja docs/como-adicionar-conteudo.md para criar novos (espero mesmo que voces leiam isso).
+// Personagens do Let's Date!
 // - genero: "Homem" ou "Mulher" (usado pelo filtro "O que você busca?")
 // - preferencias: ids de encontro.json (roupa e local) e de itens.json (presente)
 // - topicos: cada "Conversar" usa o próximo tópico; as opções aparecem embaralhadas
 // - qualidade: "Bom" (+40), "Regular" (+20), "Ruim" (-10) ou "Pessimo" (-30)
-// - dica (opcional): anotação que o jogador ganha ao escolher a opção
-// - loja (opcional): conseguir um encontro libera desconto permanente nesses itens
-// - use {apelido} para o NPC chamar o jogador pelo apelido
+// - dica: anotação que o jogador ganha ao escolher a opção
+// - loja: conseguir um encontro libera desconto permanente nesses itens
+// - {apelido} para o NPC chamar o jogador pelo apelido
 [
   {
     "id": "maria",
@@ -171,45 +171,6 @@
         ]
       }
     ]
-  },
-  {
-    "id": "kayla",
-    "nome": "Kayla Schrute",
-    "idade": 35,
-    "genero": "Mulher",
-    "biografia": "Há mais de 15 anos no mesmo ramo! Busco uma pessoa decente para me relacionar e seguir a linhagem da família Schrute. Fazendas, tratores, beterrabas, flores e diversos outros bens para te impressionar.",
-    "preferencias": { "roupa": "classico", "presente": "chocolates", "local": "restaurante" },
-    "loja": { "nome": "Fazenda Schrute — beterrabas e flores", "itens": [ "flores" ], "desconto": 30 },
-    "topicos": [
-      {
-        "fala": "Identifique-se, {apelido}. Quais são suas qualificações para um relacionamento sério?",
-        "opcoes": [
-          { "qualidade": "Bom",     "texto": "Poucas pessoas têm tanta disciplina para seguir no mesmo ramo por tanto tempo. Admiro isso.", "resposta": "Aparentemente você tem capacidade para observar os fatos. Outros desperdiçam seu tempo procurando um propósito para a vida." },
-          { "qualidade": "Regular", "texto": "Beterrabas são interessantes, acho.", "resposta": "Interessantes? São o sustento de uma linhagem inteira." },
-          { "qualidade": "Ruim",    "texto": "Não gosto muito de fazendas, suja muito a roupa.", "resposta": "Você não sobreviveria um dia no inverno rigoroso." },
-          { "qualidade": "Pessimo", "texto": "Você parece meio maluca com essas coisas de beterraba.", "resposta": "Falso. Sou perfeitamente sã. Você que é ignorante." }
-        ]
-      },
-      {
-        "fala": "Pergunta número dois. Qual é o encontro mais eficiente?",
-        "opcoes": [
-          { "qualidade": "Bom",     "texto": "Um jantar formal em restaurante, horário marcado e uma caixa de chocolates.", "resposta": "Correto. Restaurante tem cardápio, horário e conta dividida. E chocolate é a única sobremesa aceitável além da beterraba.", "dica": "Kayla quer um jantar em restaurante e adora chocolates." },
-          { "qualidade": "Regular", "texto": "Um bom terno resolve qualquer encontro.", "resposta": "Concordo. Terno simples, poucos acessórios. Brilho em excesso é coisa de amador.", "dica": "Kayla aprecia o estilo clássico: terninho e poucos acessórios." },
-          { "qualidade": "Ruim",    "texto": "Ir sem planejar nada e ver no que dá.", "resposta": "Improviso é a mãe do fracasso." },
-          { "qualidade": "Pessimo", "texto": "Um encontro em qualquer lugar, menos numa fazenda chata.", "resposta": "Falso. Minha fazenda é a melhor do condado. Bloqueio iminente." }
-        ]
-      }
-    ],
-    "conviteAceito": "Aceito. Compareça pontualmente, {apelido}. Atrasos serão anotados.",
-    "conviteRecusado": "Negativo. Volte quando tiver mais qualificações.",
-    "palavrasChave": [
-      "fazenda",
-      "disciplina",
-      "pontual",
-      "beterraba",
-      "trabalhador"
-    ],
-    "reacaoBiografia": "Sua biografia menciona {palavra}. Qualificação aceita. Pode prosseguir, {apelido}."
   },
   {
     "id": "davi",
@@ -378,6 +339,8 @@
     ]
   },
 
+
+  
 // NPCS HOMENS
   
   {
@@ -517,7 +480,7 @@
     "idade": 27,
     "genero": "Homem",
     "biografia": "Instrutor de surf, acordo às 5h pra pegar onda. Se tiver show de rock na orla, tô dentro. Procuro alguém pra dividir o pôr do sol.",
-    "preferencias": { "roupa": "esportivo", "presente": "ingressos-show", "local": "praia" },
+    "preferencias": { "roupa": "esportivo", "presente": "ingressos-show", "local": "casa-show" },
     "topicos": [
       {
         "fala": "E aí, {apelido}! Já pegou onda alguma vez?",
@@ -531,7 +494,7 @@
       {
         "fala": "Qual o melhor jeito de terminar o dia, pra você?",
         "opcoes": [
-          { "qualidade": "Bom",     "texto": "Pôr do sol na praia e depois um show ao vivo.", "resposta": "Isso aí! Pé na areia e um show de rock... se você aparecer com ingressos, eu caso, haha.", "dica": "Bruno ama a praia e adoraria ganhar ingressos de show." },
+          { "qualidade": "Bom",     "texto": "Pôr do sol na praia e depois um show ao vivo.", "resposta": "Isso aí! Pé na areia e um show de rock... se você aparecer com ingressos, eu caso, haha.", "dica": "Bruno adoraria ganhar ingressos de show." },
           { "qualidade": "Regular", "texto": "Depois de um treino, banho e roupa confortável.", "resposta": "Tô sempre de camiseta justa e jeans, roupa esportiva é mais a minha cara.", "dica": "Bruno curte o estilo esportivo." },
           { "qualidade": "Ruim",    "texto": "Num shopping com ar-condicionado.", "resposta": "Shopping me dá sono, hahaha." },
           { "qualidade": "Pessimo", "texto": "Dormindo cedo, que é coisa de gente séria.", "resposta": "Aí não dá, né? A vida tá lá fora!" }
@@ -612,6 +575,24 @@
           { "qualidade": "Pessimo", "texto": "Se eu estou pagando, posso agir como quero.", "resposta": "Ai, nada a ver?? Pagar por um serviço não significa comprar o direito de humilhar alguém. Faz favor." }
         ]
       }
+      {
+        "fala": "Admito que sou péssimo em guardar segredo quando to muito animado com alguma novidade. Aconteceu alguma coisa boa? A minha vontade é contar pra todo mundo IMEDIATAMENTE!",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Hahaha, sou meio assim também! Impossível esconder quando to muito feliz.", "resposta": "Felicidade boa é felicidade compartilhada, só não me conte uma novidade se quiser que eu fique quietinho HAHAHA." },
+          { "qualidade": "Regular", "texto": "Eu costumo esperar o momento certo pra contar as coisas.", "resposta": "Admiro esse autocontrole! Às vezes eu nem penso muito, só saio falando o que vem na mente." },
+          { "qualidade": "Ruim",    "texto": "Prefiro não compartilhar muito da minha vida com os outros.", "resposta": "Faz bem! Também sei respeitar quem prefere guardar as coisas pra si." },
+          { "qualidade": "Pessimo", "texto": "Ninguém precisa saber de tudo que acontece na sua vida.", "resposta": "Errado não ta. Mas não me peça pra esconder uma coisa importante, haha!" }
+        ]
+      },
+      {
+        "fala": "Eu AMO filmes românticos, principalmente aqueles que me fazem ficar pensando na história depois que os créditos acabam. Sou um pouquinho sentimental, fazer o que hahah. ",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Idem! Adoro aqueles romances felizes e bonitinhos que deixam a gente pensando no casal por dias.", "resposta": "SIMM! E eu ainda fico imaginando finais alternativos criando várias teorias aleatórias." },
+          { "qualidade": "Regular", "texto": "Total! Ainda mais aquelas comédias-românticas que deixam a gente apaixonados também.", "resposta": "Também AMO uma comédia romântica! Mas admito que sou muito mais dramático." },
+          { "qualidade": "Ruim",    "texto": "Sou mais chegado em filmes de suspense, faz tempo que não vejo um romance.", "resposta": "Um suspense bem construído também me conquista demais! Mas não desiste dos romances tão facilmente não." },
+          { "qualidade": "Pessimo", "texto": "Filme romântico é perda de tempo, só tem clichê.", "resposta": "Ai, você acabou de ferir meu coração cinéfilo! Mas relaxa, prometo não te obrigar a assistir um clichê comigo." }
+        ]
+      }
     ],
     "conviteAceito": "EEE VAMOSS!!! Já tava achando que não ia me chamar.",
     "conviteRecusado": "Ih, não vai rolar não, sinto muito {apelido}.",
@@ -623,6 +604,71 @@
       "roupa"
     ],
     "reacaoBiografia": "OLHA, se tem \"{palavra}\" na bio já sei que vem coisa boa."
+  },
+  {
+    "id": "gabriel",
+    "nome": "Gabriel Silva",
+    "idade": 31,
+    "genero": "Homem",
+    "biografia": "Professor de história, apaixonado por viagens, gastronomia e boas conversas. Curioso, irônico e sempre pronto para uma aventura ou uma discussão aleatória.",
+    "preferencias": { "roupa": "casual", "presente": "livro", "local": "restaurante" },
+    "topicos": [
+      {
+        "fala": "Tenho uma queda enorme por antiguidades, sabia? Sempre procuro por feiras de antiguidade, gosto de imaginar quem foram os donos daqueles objetos, por onde passaram e quais histórias poderiam contar.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "É fascinante! Objetos antigos sempre guardam um pedacinho do passado.", "resposta": "Imagina quantas pessoas já seguraram aquele objeto antes de nós? E agora fazemos parte da sua história também." },
+          { "qualidade": "Regular", "texto": "Acho interessante, mas não teria muita paciência para procurar essas coisas.", "resposta": "Justo! Garimpar antiguidades exige um pouco de paciência mesmo. Embora, para mim, seja quase uma caça ao tesouro com menos piratas e mais poeira." },
+          { "qualidade": "Ruim",    "texto": "Não vejo muita graça em comprar coisas velhas.", "resposta": "Você está olhando apenas para a idade do objeto. Infelizmente nem todo mundo gosta desse tipo de viagem ao passado." },
+          { "qualidade": "Pessimo", "texto": "Isso é só acumular tralha. Melhor comprar tudo novo.", "resposta": "Fascinante. E após isso, basta esperar alguns anos e jogar tudo fora também." }
+        ]
+      },
+      {
+        "fala": "Adoro cozinhar e experimentar receitas novas, é bom conhecer a origem dos pratos, mas raramente sigo as receitas à risca. Improvisar faz parte da diversão na cozinha. E para você?",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Deve ser muito divertido! Gosto de criatividade na cozinha.", "resposta": "É uma aventura! Às vezes sai algo maravilhoso, outras vezes uma receita que jamais deveria ser repetida." },
+          { "qualidade": "Regular", "texto": "Gosto de cozinhar, mas prefiro seguir receitas para não errar.", "resposta": "Sensata. Embora seguir instruções nunca tenha sido exatamente meu forte." },
+          { "qualidade": "Ruim",    "texto": "Não gosto de cozinhar. Prefiro pedir comida pronta.", "resposta": "Hahaha, cada um com seus talentos! Você abre um aplicativo, eu quase incendeio a cozinha." },
+          { "qualidade": "Pessimo", "texto": "Cozinhar é uma obrigação chata demais, não tem como gostar.", "resposta": "Que pensamento triste. Infelizmente nem todos nasceram para apreciar uma boa experiência gastronômica." }
+        ]
+      },
+      {
+        "fala": "Tenho um hábito curioso: adoro fazer perguntas aleatórias durante uma conversa. Podemos estar falando sobre o jantar e, de repente, estou procurando como seria a alimentação de um astronauta no século XVIII.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Hahaha, adoro esse tipo de conversa! Não falta assunto com gente assim.", "resposta": "Finalmente uma pessoa preparada para meus momentos de divagação! Não faltará assunto quando saímos..." },
+          { "qualidade": "Regular", "texto": "Depende do assunto. Em alguns momentos essa atitude pode ser inconveniente.", "resposta": "Que sinceridade haha! Prometo tentar selecionar melhor minhas viagens mentais, mas não garanto nada." },
+          { "qualidade": "Ruim",    "texto": "Acho cansativo ficar mudando de assunto toda hora.", "resposta": "Às vezes minha cabeça parece uma estação de rádio sem sintonia. Mas vou tentar não transformar toda conversa em documentário." },
+          { "qualidade": "Pessimo", "texto": "Você deveria apenas a falar do que realmente importa.", "resposta": "Claro, porque sua definição de assunto interessante deve ser incrível. Estou ansioso para descobrir... " }
+        ]
+      },
+      {
+        "fala": "Dar aula de história para crianças é sempre uma aventura. Preciso transformar guerras e revoluções em histórias que chamem a atenção delas. Mesmo com anos de sala de aula, nunca estou preparado para todas as perguntas inesperadas haha.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Mesmo assim, parece ser muito divertido ensinar crianças.", "resposta": "E é mesmo, a curiosidade delas é incrível. Às vezes fazem perguntas melhores que meus próprios alunos adultos." },
+          { "qualidade": "Regular", "texto": "Imagino que deva ser bastante trabalhoso manter a atenção delas.", "resposta": "Nem me fale! Quase nunca ficam em silencio, parece que estou sempre negociando minha própria sobrevivência." },
+          { "qualidade": "Ruim",    "texto": "Eu não teria paciência para responder tanta pergunta.", "resposta": "Isso vem com o tempo, é fundamental para eles fazer tantas perguntas nessa idade." },
+          { "qualidade": "Pessimo", "texto": "Crianças não precisam aprender tanta história assim.", "resposta": "Claro, porque conheceríamos o passado quando podemos simplesmente repetir os mesmos erros? Brilhante opinião." }
+        ]
+      },
+      {
+        "fala": "Estou aprendendo italiano. É um idioma bonito, e quero conseguir conversar durante minhas viagens. Minha pronúncia vem sido o maior problema... ainda parece uma tentativa de assassinato da língua italiana.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Tenho vontade de aprender, mas acho muito complicado.", "resposta": "Não se preocupe com isso, podemos praticar juntos. Eu sou um ótimo professor mesmo haha" },
+          { "qualidade": "Regular", "texto": "Aprender um novo idioma é sempre uma ótima experiência.", "resposta": "É, eu só preciso convencer os italianos de que estou mesmo tentando falar a língua deles, não invocar alguma entidade maligna." },
+          { "qualidade": "Ruim",    "texto": "Não vejo muita utilidade em aprender outro idioma.", "resposta": "Sim, o mundo inteiro deveria se adaptar ao nosso vocabulário quando viajamos. Muito prático mesmo." },
+          { "qualidade": "Pessimo", "texto": "Isso parece uma perda de tempo. Existem tradutores para isso.", "resposta": "Mesmo? Eu não sabia disso! Daqui a pouco inventam um aplicativo para solicitar viagens de carro sem precisar saber dirigir." }
+        ]
+      }      
+    ],
+    "conviteAceito": "Eu quem deveria chamar você primeiro, mas dessa vez eu aceito o convite.",
+    "conviteRecusado": "Dispenso, {apelido}, infelizmente não temos muito em comum.",
+    "palavrasChave": [
+      "gastronomia",
+      "comer",
+      "cozinhar",
+      "estudar",
+      "faculdade"
+    ],
+    "reacaoBiografia": "Parece que esta conversa vai ser interessante..."
   },
 
 // NPCS MULHERES
@@ -689,7 +735,7 @@
       "cafeteria",
       "ler",
     ],
-    "reacaoBiografia": "Gostei de ler \"{palavra}\" na bio! Acho que já temos algo em comum..."
+    "reacaoBiografia": "Gostei de ler \"{palavra}\" na bio! Acho que já temos algo em comum...",
   },
   {
     "id": "bianca",
@@ -810,7 +856,7 @@
       }
     ],
     "conviteAceito": "Estava aguardando seu convite, {apelido}!",
-    "conviteRecusado": "Acho que nossa conersa mão foi interessante para sairmos juntos.",
+    "conviteRecusado": "Acho que nossa conversa não foi interessante para sairmos juntos.",
     "palavrasChave": [
       "comer",
       "restaurante",
