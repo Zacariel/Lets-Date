@@ -36,6 +36,9 @@ namespace JogoTextual
                 saida.Aviso($"O arquivo de save estava corrompido. Uma cópia foi guardada em {persistencia.Caminho}.bak e um perfil novo será criado.");
             }
 
+            
+            saida.VelocidadeTexto = salvos.VelocidadeTexto;
+            
             var contexto = new ContextoJogo(catalogo, saida, entrada, CriarAleatorio(), persistencia, salvos);
 
             try
