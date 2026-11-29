@@ -43,6 +43,7 @@ namespace JogoTextual.Tests
         [Fact]
         public void DescreverDia_MostraQuantoFalta()
         {
+                Campanha campanha = RegrasCampanha.Nova(Dificuldade.Medio);
                 Assert.Equal("Faltam 3 dias para o Dia dos Namorados.", RegrasCampanha.DescreverDia(campanha));
 
                 campanha.DiaAtual = 3;
