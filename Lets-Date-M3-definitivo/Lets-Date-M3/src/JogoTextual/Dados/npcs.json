@@ -435,7 +435,7 @@
       }
     ],
     "conviteAceito": "Acerto crítico! Aceito, {apelido}! Vou levar meus dados da sorte.",
-    "conviteRecusado": "Rolei um 1 aqui... acho que não vai rolar, {apelido}.",
+    "conviteRecusado": "Rolei um 1 aqui... acho que não vai dar, {apelido}.",
     "palavrasChave": [
       "jogo",
       "rpg",
@@ -524,7 +524,7 @@
         "opcoes": [
           { "qualidade": "Bom",     "texto": "Nunca, mas adoraria que você me ensinasse!", "resposta": "Fechou! A primeira aula é por minha conta, haha." },
           { "qualidade": "Regular", "texto": "Já tentei, levei um caldo e desisti.", "resposta": "Todo surfista já levou caldo! Faz parte." },
-          { "qualidade": "Ruim",    "texto": "Prefiro piscina, mar é muito gelado.", "resposta": "Ah, mas a água fria acorda a alma!" },
+          { "qualidade": "Ruim",    "texto": "Prefiro piscina, mar é muito gelado.", "resposta": "É a água fria que acorda a alma!" },
           { "qualidade": "Pessimo", "texto": "Surfista é tudo desocupado.", "resposta": "Desocupado que acorda às 5h? Valeu, hein, {apelido}." }
         ]
       },
@@ -532,11 +532,38 @@
         "fala": "Qual o melhor jeito de terminar o dia, pra você?",
         "opcoes": [
           { "qualidade": "Bom",     "texto": "Pôr do sol na praia e depois um show ao vivo.", "resposta": "Isso aí! Pé na areia e um show de rock... se você aparecer com ingressos, eu caso, haha.", "dica": "Bruno ama a praia e adoraria ganhar ingressos de show." },
-          { "qualidade": "Regular", "texto": "Depois de um treino, banho e roupa confortável.", "resposta": "Tô sempre de camiseta justa e jeans, roupa esportiva é a minha cara.", "dica": "Bruno curte o estilo esportivo." },
+          { "qualidade": "Regular", "texto": "Depois de um treino, banho e roupa confortável.", "resposta": "Tô sempre de camiseta justa e jeans, roupa esportiva é mais a minha cara.", "dica": "Bruno curte o estilo esportivo." },
           { "qualidade": "Ruim",    "texto": "Num shopping com ar-condicionado.", "resposta": "Shopping me dá sono, hahaha." },
           { "qualidade": "Pessimo", "texto": "Dormindo cedo, que é coisa de gente séria.", "resposta": "Aí não dá, né? A vida tá lá fora!" }
         ]
-      }
+      },
+      {
+        "fala": "Esses dias fui num festival e acabei conhecendo uma banda meio desconhecida que virou uma das minhas favoritas. É sempre legal descobrir artistas novos.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Também adoro! Me passa as suas recomendações depois haha.", "resposta": "Opaa, pra já! To preparando uma playlist pra você, só não vale reclamar se viciar no som haha." },
+          { "qualidade": "Regular", "texto": "Sou mais de ouvir as bandas que já conheço e gosto.", "resposta": "Justo, mas de vez em quando vale dar uma chance pra um som mais diferente." },
+          { "qualidade": "Ruim",    "texto": "Essas ai geralmente são bem ruins.", "resposta": "Pior que algumas são mesmo, mas é justamente aí que mora a graça de procurar a real coisa boa!" },
+          { "qualidade": "Pessimo", "texto": "Sou mais das músicas antigas, uma geração que sabia o que fazer.", "resposta": "Respeito muito os clássicos, mas tem muito moleque fazendo som incrível por ai." }
+        ]
+      },
+      {
+        "fala": "Uma das coisas que mais gosto no verão é poder passar o dia inteiro ao ar livre. Com um mundo tão bonito lá fora, se eu ficar só em casa enlouqueço.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Melhor programa pro verão é pegar um sol na areia e beber uma água de coco.", "resposta": "Exatamente! Só faltou a parte de tomar um banho de água salgada no teu programa haha." },
+          { "qualidade": "Regular", "texto": "Gosto de sair, mas também valorizo bastante um dia tranquilo em casa.", "resposta": "É, mesmo quem gosta de aventura precisa de um dia sossegado as vezes." },
+          { "qualidade": "Ruim",    "texto": "Prefiro o inverno, mas verão tem seu charme também.", "resposta": "Aí você me quebra! Hahaha. Mas admito que um friozinho com uma bebida bem quente tem seu valor." },
+          { "qualidade": "Pessimo", "texto": "Não entendo essa animação toda com atividades ao ar livre.", "resposta": "Hahaha, acho que a gente vai ter que negociar bastante pra escolher um programa legal esse finde!" }
+        ]
+      },
+      {
+        "fala": "Tenho muita vontade de aprender a tocar guitarra. Acho que eu ia passar horas tentando aprender os riffs das minhas bandas favoritas, haha.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Já posso até imaginar você montando uma banda.", "resposta": "Não vou mentir, no banho me imagino num palco algumas vezes. O vocal já tem hahaha só falta tocar direito." },
+          { "qualidade": "Regular", "texto": "Demais! Eu sempre tive vontade de aprender piano.", "resposta": "Piano tem muito charme! Se os dois aprenderem, dá pra rolar uma parceria musical legal algum dia ein." },
+          { "qualidade": "Ruim",    "texto": "Guitarra parece muito difícil, eu escolheria um instrumento mais simples.", "resposta": "Difícil mesmo, mas esse desafio faz parte da diversão. Não espero virar um astro da noite pro dia, haha." },
+          { "qualidade": "Pessimo", "texto": "Apenas ouvir música é prazeroso o suficiente pra mim.", "resposta": "Só ouvir já é bom mesmo, mas fazer música deve ser outra experiência mano." }
+        ]
+      }  
     ],
     "conviteAceito": "Partiu! Vai ser irado, {apelido}!",
     "conviteRecusado": "Valeu pelo convite, {apelido}, mas acho que não vai rolar.",
@@ -549,6 +576,53 @@
       "academia"
     ],
     "reacaoBiografia": "Ó, {palavra} na bio! Já gostei de você, {apelido}!"
+  },
+  {
+    "id": "igor",
+    "nome": "Igor Martins",
+    "idade": 20,
+    "genero": "Homem",
+    "biografia": "Estudante de moda e cinéfilo assumido. Amo sair nas noites de estreia e ver os figurinos impecáveis, procuro uma conpanhia interessante pras minhas aventuras.",
+    "preferencias": { "roupa": "romantico", "presente": "chocolates", "local": "cinema" },
+    "topicos": [
+      {
+        "fala": "Eu podia passar HORAAS falando sobre figurinos de filmes! Confesso, tem vezes que eu gosto mais de analisar as roupas dos personagens do que a história mesmo HAHAH.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Amo quando o figurino é tão bom que conta a história do personagem!", "resposta": "SIM!!! A roupa diz tanto sobre alguém sem precisar de uma única fala." },
+          { "qualidade": "Regular", "texto": "Acho que nunca reparei muito nisso, geralmente presto atenção na história mesmo.", "resposta": "SEM PROBLEMASS!! Vou começar a apontar TODOS os detalhes pra você! Depois que começa a reparar, não consegue mais parar." },
+          { "qualidade": "Ruim",    "texto": "Pra mim roupa em filme não faz diferença nenhuma.", "resposta": "Como assim, criatura???? Hahaha. Um figurino bem pensado transforma TOTAL uma cena!" },
+          { "qualidade": "Pessimo", "texto": "Acho besteira ficar analisando roupa de personagem.", "resposta": "Ai, que falta de sensibilidade estética! Mas tudo bem neh, não podemos concordar em tudo." }
+        ]
+      },
+      {
+        "fala": "Tenho uma tradição: quando vou ao cinema, SEMPRE compro uma pipoca, alguma coisinha doce e um copão de refri. Inaceitável assistir a um filme sem nada pra beliscar.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Essas são coisas obrigatórias numa sessão de cinema.", "resposta": "Exatooo! Já podemos combinar nossa sessão juntos einn, e compramos vários doces diferêntes.", "dica": "Igor gosta de coisas doces, dar chocolates parece uma boa ideia!" },
+          { "qualidade": "Regular", "texto": "Gosto de pipoca, mas geralmente não compro mais nada.", "resposta": "Pelo menos você não dispensa a parte mais importante pra noite!" },
+          { "qualidade": "Ruim",    "texto": "Prefiro assistir a filmes em casa, sem gastar com comida cara.", "resposta": "Ahh é gostoso demais, mas a experiência da sala de cinema é especial!" },
+          { "qualidade": "Pessimo", "texto": "Comer durante o filme atrapalha quem está assistindo.", "resposta": "Meu Deus, mas vendem comida lá pra você comer! Quem se incomoda que veja o filme em casa." }
+        ]
+      },
+      {
+        "fala": "Uma coisa que me irrita PROFUNDAMENTE é gente mal-educada com quaisquer funcionários. Pode ter TODO o dinheiro do mundo, se não sabe tratar os outros com respeito, eu perco total o interesse.",
+        "opcoes": [
+          { "qualidade": "Bom",     "texto": "Tratar os outros com educação e respeito é o mínimo.", "resposta": "SIM, zero paciência pra gente sem noção." },
+          { "qualidade": "Regular", "texto": "As vezes você ta num dia ruim, mas não deve descontar nos outros.", "resposta": "Exatamente! Tipo, ninguém precisa estar feliz o tempo inteiro neh, mas respeito não deveria depender do humor." },
+          { "qualidade": "Ruim",    "texto": "Mas às vezes os funcionários também não ajudam, né?", "resposta": "Sim ué, existem situações complicadas dos dois lados, mas tratar alguém mal não devia ser a primeira reação." },
+          { "qualidade": "Pessimo", "texto": "Se eu estou pagando, posso agir como quero.", "resposta": "Ai, nada a ver?? Pagar por um serviço não significa comprar o direito de humilhar alguém. Faz favor." }
+        ]
+      }
+    ],
+    "conviteAceito": "EEE VAMOSS!!! Já tava achando que não ia me chamar.",
+    "conviteRecusado": "Ih, não vai rolar não, sinto muito {apelido}.",
+    "palavrasChave": [
+      "cinema",
+      "moda",
+      "filme",
+      "filmes",
+      "roupa"
+    ],
+    "reacaoBiografia": "OLHA, se tem \"{palavra}\" na bio já sei que vem coisa boa."
   },
 
 // NPCS MULHERES
