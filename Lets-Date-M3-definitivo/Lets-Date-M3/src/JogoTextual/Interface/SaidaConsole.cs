@@ -61,12 +61,6 @@ namespace JogoTextual.Interface
 
         public void Narracao(string texto) => Colorido(ConsoleColor.DarkGray, () => _saida.WriteLine(texto));
 
-             public void Narracao(string texto, bool devagar = true)
-        {
-            if (devagar) Colorido(ConsoleColor.DarkGray, () => EscreverDevagar(texto));
-            else Colorido(ConsoleColor.DarkGray, () => _saida.WriteLine(texto));
-        }
-
         public void Fala(string quem, string texto)
         {
             Colorido(ConsoleColor.Magenta, () => _saida.Write($"{quem}: "));
