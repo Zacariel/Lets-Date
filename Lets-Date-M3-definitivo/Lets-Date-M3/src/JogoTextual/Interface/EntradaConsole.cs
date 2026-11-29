@@ -104,7 +104,7 @@ namespace JogoTextual.Interface
         public void Pausar(string mensagem = "Aperte ENTER para continuar...")
         {
             _saida.Texto();
-            _saida.Narracao(mensagem);
+            _saida.Narracao(mensagem, devagar: false);
             LerLinha();
         }
     }
