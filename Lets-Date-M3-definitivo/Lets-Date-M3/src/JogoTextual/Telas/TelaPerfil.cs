@@ -19,7 +19,7 @@ namespace JogoTextual.Telas
             {
                 c.Saida.Texto($"Cartão:    {c.Salvos.DadosCompra.ApelidoCartao} (fictício)");
             }
-
+                        c.Saida.Texto($"Texto:     {NomeVelocidade(c.Salvos.VelocidadeTexto)}");
             c.Saida.Texto();
             c.Saida.Menu(new[]
             {
@@ -27,10 +27,11 @@ namespace JogoTextual.Telas
                 (2, "Alterar biografia"),
                 (3, "Alterar o que você busca"),
                 (4, "Comprar mais conversas!"),
+                (5, "Velocidade do texto"),
                 (0, "Retornar")
             });
 
-            switch (c.Entrada.LerOpcao(0, 4))
+            switch (c.Entrada.LerOpcao(0, 5))
             {
                 case 1:
                     perfil.Apelido = c.Entrada.LerTexto("Novo apelido: ", 20);
@@ -54,6 +55,20 @@ namespace JogoTextual.Telas
                 case 4:
                     FluxoCompraConversa.Executar(c);
                     return Tela.Perfil;
+                                    case 5:
+                    c.Saida.Menu(new[] { (1, "Desligado"), (2, "Rápido"), (3, "Normal"), (4, "Lento") });
+                    int velocidade = c.Entrada.LerOpcao(1, 4) switch
+                    {
+                        1 => Constantes.VelocidadeTextoDesligado,
+                        2 => Constantes.VelocidadeTextoRapido,
+                        3 => Constantes.VelocidadeTextoNormal,
+                        _ => Constantes.VelocidadeTextoLento
+                    };
+                    c.Salvos.VelocidadeTexto = velocidade;
+                    c.Saida.VelocidadeTexto = velocidade;
+                    c.Saida.Fala("Let's Date", "É nessa velocidade que as conversas vão aparecer!");
+                    Confirmar(c);
+                    return Tela.Perfil;
                 default:
                     return Tela.MenuInicial;
             }
@@ -65,5 +80,14 @@ namespace JogoTextual.Telas
             c.Saida.Sucesso("Perfil atualizado!");
             c.Entrada.Pausar();
         }
+        
+        private static string NomeVelocidade(int ms) => ms switch
+        {
+            Constantes.VelocidadeTextoDesligado => "Desligado",
+            Constantes.VelocidadeTextoRapido => "Rápido",
+            Constantes.VelocidadeTextoNormal => "Normal",
+            Constantes.VelocidadeTextoLento => "Lento",
+            _ => $"{ms} ms por letra"
+        };
     }
 }
