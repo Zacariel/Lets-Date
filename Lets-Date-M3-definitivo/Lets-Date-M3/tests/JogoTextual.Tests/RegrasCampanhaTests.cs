@@ -7,8 +7,8 @@ namespace JogoTextual.Tests
     public class RegrasCampanhaTests
     {
         [Theory]
-        [InlineData(Dificuldade.Facil, 15)]   // 14 dias antes + o Dia dos Namorados
-        [InlineData(Dificuldade.Medio, 8)]    // 7 + 1
+        [InlineData(Dificuldade.Facil, 8)]   // 7 dias antes + o Dia dos Namorados
+        [InlineData(Dificuldade.Medio, 4)]   // 3 + 1
         [InlineData(Dificuldade.Dificil, 1)]  // só o dia
         public void NovaCampanha_TemOsDiasDaDificuldade(Dificuldade dificuldade, int diasTotais)
         {
