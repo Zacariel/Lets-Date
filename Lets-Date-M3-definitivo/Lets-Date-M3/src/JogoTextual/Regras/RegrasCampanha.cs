@@ -46,8 +46,8 @@ namespace JogoTextual.Regras
         {
             return dificuldade switch
             {
-                Dificuldade.Facil => "Fácil (2 semanas)",
-                Dificuldade.Medio => "Médio (1 semana)",
+                Dificuldade.Facil => "Fácil (1 semana)",
+                Dificuldade.Medio => "Médio (3 dias)",
                 _ => "Difícil (no próprio dia)"
             };
         }
