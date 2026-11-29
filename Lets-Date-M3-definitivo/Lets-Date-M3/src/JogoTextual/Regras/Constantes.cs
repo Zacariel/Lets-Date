@@ -55,5 +55,12 @@ namespace JogoTextual.Regras
 
         //Biografia
         public const int BonusBiografia = 10;            // NPC achou algo em comum na sua bio
+
+                // Velocidade do texto (milissegundos por letra; 0 = instantâneo)
+        public const int VelocidadeTextoDesligado = 0;
+        public const int VelocidadeTextoRapido = 15;
+        public const int VelocidadeTextoNormal = 35;
+        public const int VelocidadeTextoLento = 60;
+        public const int VelocidadeTextoPadrao = VelocidadeTextoNormal;
     }
 }
