@@ -507,7 +507,7 @@
           { "qualidade": "Ruim",    "texto": "Mas às vezes os funcionários também não ajudam, né?", "resposta": "Sim ué, existem situações complicadas dos dois lados, mas tratar alguém mal não devia ser a primeira reação." },
           { "qualidade": "Pessimo", "texto": "Se eu estou pagando, posso agir como quero.", "resposta": "Ai, nada a ver?? Pagar por um serviço não significa comprar o direito de humilhar alguém. Faz favor." }
         ]
-      }
+      },
       {
         "fala": "Admito que sou péssimo em guardar segredo quando to muito animado com alguma novidade. Aconteceu alguma coisa boa? A minha vontade é contar pra todo mundo IMEDIATAMENTE!",
         "opcoes": [
