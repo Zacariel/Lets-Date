@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using JogoTextual.Regras;
 
 namespace JogoTextual.Dominio
 {
@@ -47,12 +48,15 @@ namespace JogoTextual.Dominio
         public List<FinalJogo> FinaisDesbloqueados { get; set; } = new List<FinalJogo>();
         public int DiasJogados { get; set; }
 
-        /// 
-        ///  campanha em andamento (dificuldade, dia atual e relacionamentos).
-        /// Null quando nenhuma campanha foi começada ou quando a última terminou.
-        /// Saves antigos continuam funcionando: o campo só fica vazio.
-        /// 
+        ///  campanha em andamento (dificuldade, dia atual e relacionamentos)
+        /// Null quando nenhuma campanha foi começada ou quando a última terminou
+        /// Saves antigos continuam funcionando: o campo só fica vazio
         public Campanha? Campanha { get; set; }
+
+        
+        /// Velocidade do texto escolhida nas Configurações (ms por letra)
+        /// Saves antigos não têm esse campo e recebem o padrão
+        public int VelocidadeTexto { get; set; } = Constantes.VelocidadeTextoPadrao;
     }
 
     /// Uma conversa em andamento com um NPC.
