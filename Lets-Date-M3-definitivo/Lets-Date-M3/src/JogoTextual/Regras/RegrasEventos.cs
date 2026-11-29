@@ -89,8 +89,7 @@ namespace JogoTextual.Regras
             {
                 roupa != null ? $"curte o estilo {roupa.Nome}." : null,
                 presente != null ? $"adoraria ganhar {presente.Nome}." : null,
-                             local != null ? $"prefere sair para: {local.Nome}." : null,
-                !string.IsNullOrWhiteSpace(npc.Personalidade) ? $"é do tipo {npc.Personalidade}." : null
+                local != null ? $"prefere sair para: {local.Nome}." : null
             }.OfType<string>();
         }
     }

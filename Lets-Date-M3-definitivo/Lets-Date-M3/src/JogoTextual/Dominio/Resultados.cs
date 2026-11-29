@@ -68,18 +68,5 @@ namespace JogoTextual.Dominio
         /// pontos perdidos por repetir presente ou lugar com a mesma pessoa.
         public int PenalidadeRepeticao { get; set; }
         public int Bonus { get; set; }
-        
-        /// Pontos que o presente deu (ou tirou) neste encontro.
-        public int PontosPresente { get; set; }
-    }
-    
-    /// Resultado da avaliação do presente: a reação do NPC e quantos pontos valeu.
-    public class AvaliacaoPresente
-    {
-        public ReacaoPresente Reacao { get; set; }
-        public int Pontos { get; set; }
-
-        /// Quantas vezes esse mesmo presente já tinha sido dado para esse NPC antes.
-        public int VezesRepetido { get; set; }
     }
 }

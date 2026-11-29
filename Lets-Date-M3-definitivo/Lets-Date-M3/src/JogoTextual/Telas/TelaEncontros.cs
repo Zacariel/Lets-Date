@@ -72,20 +72,13 @@ namespace JogoTextual.Telas
 
             EscolhasEncontro escolhas = leitor.Ler();
             int bonus = UsarItensDeSatisfacao(c);
-                      // A repetição do presente agora é tratada em RegrasPresentes (vai enjoando aos poucos);
-            // aqui fica só a repetição do lugar.
-            int repeticao = RegrasRelacionamento.PenalidadeRepeticao(rel, null, escolhas.LocalId);
-
-            PreferenciasNpc gostos = npc.PreferenciasDoNivel(nivelAntes);
-            Item? itemPresente = escolhas.PresenteId == null ? null : c.Catalogo.BuscarItem(escolhas.PresenteId);
-            int vezesJaDado = rel == null || escolhas.PresenteId == null ? 0 : rel.PresentesDados.Count(p => p == escolhas.PresenteId);
-            AvaliacaoPresente presente = RegrasPresentes.Avaliar(npc, itemPresente, gostos.Presente, vezesJaDado, c.Aleatorio);
+            int repeticao = RegrasRelacionamento.PenalidadeRepeticao(rel, escolhas.PresenteId, escolhas.LocalId); 
 
             ResultadoEncontro resultado = RegrasEncontro.Calcular(
                 npc, escolhas.RoupaId, escolhas.PresenteId, escolhas.LocalId, total, bonus,
-                gostos, repeticao, presente.Pontos); // gostos do capítulo + repetição + presente
+                npc.PreferenciasDoNivel(nivelAntes), repeticao); // gostos do capítulo + repetição
 
-            MostrarResultado(c, npc, escolhas, resultado, presente);
+            MostrarResultado(c, npc, escolhas, resultado);
 
             if (campanha != null) AtualizarRelacionamento(c, campanha, npc, escolhas, resultado, nivelAntes); 
 
@@ -147,7 +140,7 @@ namespace JogoTextual.Telas
             return bonus;
         }
 
-        private static void MostrarResultado(ContextoJogo c, Npc npc, EscolhasEncontro escolhas, ResultadoEncontro r, AvaliacaoPresente presenteAvaliado)
+        private static void MostrarResultado(ContextoJogo c, Npc npc, EscolhasEncontro escolhas, ResultadoEncontro r)
         {
             string roupa = c.Catalogo.BuscarRoupa(escolhas.RoupaId)?.Nome ?? escolhas.RoupaId;
             string presente = escolhas.PresenteId == null ? "sem presente" : c.Catalogo.BuscarItem(escolhas.PresenteId)?.Nome ?? escolhas.PresenteId;
@@ -155,28 +148,16 @@ namespace JogoTextual.Telas
 
             c.Saida.Secao("Como foi a noite");
             Linha(c, "Roupa", roupa, r.RoupaCerta);
-            LinhaPontos(c, "Presente", presente, r.PontosPresente);
+            Linha(c, "Presente", presente, r.PresenteCerto);
             Linha(c, "Local", local, r.LocalCerto);
             if (r.PenalidadeEncontrosExtras > 0) c.Saida.Erro($"  Correria entre encontros: -{r.PenalidadeEncontrosExtras}");
-            if (r.PenalidadeRepeticao > 0) c.Saida.Erro($"  Repetiu o lugar de outro encontro: -{r.PenalidadeRepeticao}");
-            c.Saida.Narracao("  " + c.Personalizar(RegrasPresentes.Comentario(presenteAvaliado, npc)));
+            if (r.PenalidadeRepeticao > 0) c.Saida.Erro($"  Repetiu presente ou lugar de outro encontro: -{r.PenalidadeRepeticao}"); 
             if (r.Bonus > 0) c.Saida.Sucesso($"  Itens especiais: +{r.Bonus}");
 
             c.Saida.Texto();
             c.Saida.Aviso($"{RegrasEncontro.Mensagem(r.Avaliacao, npc.Nome)} {RegrasEncontro.Estrelas(r.Avaliacao)} ({r.Satisfacao} pontos de satisfação)");
         }
 
-                /// Linha com pontos variáveis (usada pelo presente): verde se ganhou, vermelho se perdeu.
-        private static void LinhaPontos(ContextoJogo c, string rotulo, string escolha, int pontos)
-        {
-            string sinal = pontos > 0 ? "+" : "";
-            string texto = $"  {rotulo,-9} {escolha,-22} {sinal}{pontos}";
-            if (pontos > 0) c.Saida.Sucesso(texto);
-            else if (pontos < 0) c.Saida.Erro(texto);
-            else c.Saida.Texto(texto);
-        }
-
-        
         private static void Linha(ContextoJogo c, string rotulo, string escolha, bool acertou)
         {
             string texto = $"  {rotulo,-9} {escolha,-22} {(acertou ? "+10" : "-10")}";

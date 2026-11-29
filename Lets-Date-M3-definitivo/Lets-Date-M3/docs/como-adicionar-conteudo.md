@@ -4,7 +4,7 @@ Todo o conteúdo do jogo fica em `src/JogoTextual/Dados`. Para adicionar ou muda
 
 | Arquivo | O que tem |
 |---|---|
-| `npcs.json` | Personagens: diálogos, gostos, personalidade, capítulos e lojas |
+| `npcs.json` | Personagens: diálogos, gostos, capítulos e lojas |
 | `itens.json` | Presentes e itens consumíveis da loja |
 | `encontro.json` | Roupas e locais da fase de encontro |
 | `flertes.json` | Cantadas sorteadas na opção "Flertar" |
@@ -30,7 +30,6 @@ O que o jogo confere ao abrir:
 - JSON válido (vírgulas, chaves, aspas) e ids repetidos (NPC, item, roupa, local);
 - NPC com `id`, `nome`, idade 18+ e pelo menos 1 tópico; cada tópico com 2+ opções, todas com `texto` e `resposta`;
 - preferências apontando para roupa, local e presente que existem;
-- personalidade do NPC existindo em algum presente, e `presenteSurpresa` sendo um presente;
 - loja com desconto entre 1 e 99 e itens que existem;
 - consumível com efeito, preço não negativo e os 7 finais com texto.
 
@@ -46,7 +45,6 @@ Copie este modelo para dentro da lista, separado dos outros NPCs por vírgula:
   "nome": "Júlia Prado",
   "idade": 26,
   "genero": "Mulher",
-  "personalidade": "fofo",
   "biografia": "Fotógrafa, viciada em café e em pôr do sol.",
   "preferencias": { "roupa": "casual", "presente": "flores", "local": "parque" },
   "topicos": [
@@ -84,8 +82,6 @@ Copie este modelo para dentro da lista, separado dos outros NPCs por vírgula:
 
 | Campo | O que é |
 |---|---|
-| `personalidade` | Define de quais presentes o NPC gosta ou não (veja [Personalidades e presentes](#personalidades-e-presentes)). Sem ele, todo presente que não for o favorito vale como neutro. |
-| `presenteSurpresa` / `reacaoSurpresa` | "Quebra de personalidade": um presente que não combina com o NPC, mas que ele ama mesmo assim, e a fala dele quando ganha. |
 | `palavrasChave` | Se uma dessas palavras aparecer na biografia do jogador, o NPC comenta e a conversa começa com +10 de interesse. A comparação ignora maiúsculas e acentos, e acha a palavra dentro de outra ("cachorro" encontra "cachorros"). |
 | `reacaoBiografia` | O que o NPC fala nesse caso. Aceita `{apelido}` e `{palavra}`. |
 | `loja` | Se o NPC aceitar um encontro, os itens listados ganham desconto (%) permanente na loja. Ex.: `"loja": { "nome": "Sebo da Roberta", "itens": [ "livro" ], "desconto": 50 }`. |
@@ -159,53 +155,20 @@ Cuidados:
 - **Não deixe `"topicos": []` vazio** num capítulo pronto: o NPC fica sem nada para falar naquele nível (o jogo só volta para os diálogos normais quando o capítulo não existe).
 - **Não repita o mesmo `nivel`** em dois capítulos do mesmo NPC: só o primeiro vale.
 - **Se o capítulo mudar as preferências, coloque uma `dica` contando isso.** Sem ela, o jogador não tem como descobrir que o gosto mudou.
-- A personalidade fica no NPC, e não nas preferências, então ela vale em todos os capítulos sem precisar repetir.
 
-## Personalidades e presentes
+## Presentes no encontro
 
-Cada NPC tem uma `personalidade`, e cada presente de `itens.json` diz quais personalidades **gostam** dele e quais **odeiam**. No encontro, os pontos do presente são sorteados dentro de uma faixa:
-
-| Situação | Reação | Pontos |
-|---|---|---|
-| É o presente favorito (`preferencias.presente`) | Amou | +10 a +15 |
-| É o `presenteSurpresa` do NPC | Surpresa | +10 a +15 |
-| A personalidade gosta | Gostou | +5 a +10 |
-| Nem gosta nem odeia | "Ah... gostei" | −5 a +5 |
-| A personalidade odeia | Odiou | −15 a −10 |
-| Sem presente | — | −10 |
-
-A prioridade segue a ordem da tabela: o favorito ganha de tudo, e a surpresa ganha do "odeia". **Repetir o presente** com a mesma pessoa tira 5 pontos a cada vez (sem passar de −15).
-
-Personalidades usadas hoje (sem acento, para evitar erro de digitação):
-
-| Personalidade | NPCs | Gosta de | Odeia |
-|---|---|---|---|
-| `sofisticado` | Rafael, Isabella | flores, vinho, livro | pelúcia, jogo de tabuleiro |
-| `aventureiro` | Bruno, Bianca | ingressos de show, jogo de tabuleiro | chocolates |
-| `fofo` | Maria, Davi, Igor | chocolates, flores, pelúcia | vinho |
-| `intelectual` | Gabriel, Marina, Roberta | vinho, livro | ingressos de show |
-| `nerd` | Thiago | livro, jogo de tabuleiro | flores |
-| `festeiro` | Alana | vinho, ingressos de show | livro, pelúcia |
-
-Para criar uma **personalidade nova**, basta usar o nome dela no `"gostam"` ou no `"odeiam"` de pelo menos um presente e no `"personalidade"` do NPC. Se o nome do NPC não aparecer em nenhum presente, o jogo avisa ao abrir.
-
-**Quebra de personalidade** (opcional): o Rafael é `sofisticado` e odeia pelúcia, mas tem `"presenteSurpresa": "pelucia"`, então ama ganhar uma. A `reacaoSurpresa` é a fala dele nessa hora:
-
-```json
-"personalidade": "sofisticado",
-"presenteSurpresa": "pelucia",
-"reacaoSurpresa": "Eu... sempre quis um desses. Não conta pra ninguém, tá?",
-```
+Na fase de encontro, o presente vale **+10** se for o favorito do NPC (`preferencias.presente`, ou o do capítulo atual) e **−10** se for outro ou se o jogador for sem presente. Repetir o mesmo presente ou o mesmo lugar de um encontro anterior com a mesma pessoa tira **5 pontos** de cada.
 
 ## Novo item (`itens.json`)
 
 Presente (aparece na loja e pode ser entregue no encontro):
 
 ```json
-{ "id": "caneca", "nome": "Caneca personalizada", "categoria": "Presente", "preco": 14, "descricao": "Com uma foto de vocês dois.", "gostam": ["fofo", "nerd"], "odeiam": ["sofisticado"] }
+{ "id": "caneca", "nome": "Caneca personalizada", "categoria": "Presente", "preco": 14, "descricao": "Com uma foto de vocês dois." }
 ```
 
-`gostam` e `odeiam` são opcionais. Sem eles, o presente é neutro para todo mundo (só vale mais para quem o tiver como favorito). Um presente novo não precisa que nenhum NPC mude.
+Um presente novo só vale pontos para o NPC que o tiver como favorito.
 
 Consumível (precisa de um efeito):
 
@@ -244,7 +207,7 @@ Depois de cada conversa, há 50% de chance de chegar uma notificação.
 | `Dinheiro` | R$ ganhos ou perdidos (pode ser negativo) |
 | `Coragem` | Coragem ganha ou perdida (pode ser negativo) |
 | `Cupom` | Desconto em % na próxima compra |
-| `Dica` | Use `0`. Revela uma preferência ou a personalidade de alguém com encontro marcado |
+| `Dica` | Use `0`. Revela uma preferência de alguém com encontro marcado |
 | `Nada` | Use `0`. Só a mensagem, para humor |
 
 ## Finais (`finais.json`)

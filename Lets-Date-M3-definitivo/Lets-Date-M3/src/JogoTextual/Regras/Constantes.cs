@@ -53,17 +53,6 @@ namespace JogoTextual.Regras
         public const int InteresseExtraPorNivel = 15;    // match começa a conversa com 35, ficando 50, namorando 65
         public const int PenalidadeRepeticao = 5;        // repetir presente ou lugar com a mesma pessoa
 
-        
-        // Presentes e personalidades: pontos sorteados em cada faixa (mínimo e máximo, inclusive)
-        public const int PresenteAmaMinimo = 10;         // o presente favorito do NPC (ou a "quebra de personalidade")
-        public const int PresenteAmaMaximo = 15;
-        public const int PresenteGostaMinimo = 5;        // a personalidade do NPC gosta do item
-        public const int PresenteGostaMaximo = 10;
-        public const int PresenteNeutroMinimo = -5;      // nem gosta nem odeia: "ah... gostei"
-        public const int PresenteNeutroMaximo = 5;
-        public const int PresenteOdeiaMinimo = -15;      // a personalidade do NPC odeia o item
-        public const int PresenteOdeiaMaximo = -10;
-        
         //Biografia
         public const int BonusBiografia = 10;            // NPC achou algo em comum na sua bio
 

@@ -6,7 +6,7 @@ Na M2, `Jogo.cs` concentrava telas, leitura do teclado, decisões e atualizaçã
 |---|---|---|
 | `Dominio` | Dados do jogo, sem lógica de tela | `EstadoPartida`, `DadosSalvos`, `Campanha`, `Relacionamento`, `Npc`, `Item`, `Tela` (enum) |
 | `Dados` | Conteúdo em JSON, leitura e validação | `CatalogoJogo`, `CarregadorCatalogo`, `npcs.json` |
-| `Regras` | Regras do documento, sem `Console` (por isso são testáveis) | `RegrasConversa`, `RegrasEncontro`, `RegrasPresentes`, `RegrasCampanha`, `RegrasRelacionamento` |
+| `Regras` | Regras do documento, sem `Console` (por isso são testáveis) | `RegrasConversa`, `RegrasEncontro`, `RegrasCampanha`, `RegrasRelacionamento` |
 | `Telas` | O que cada tela mostra e pergunta; devolvem a próxima `Tela` | `TelaMenuInicial`, `TelaConversa`, `TelaEncontros`, `TelaFimDoDia` |
 | `Interface` | Entrada validada e saída formatada | `EntradaConsole`, `SaidaConsole` |
 | `Persistencia` | Arquivo de save | `PersistenciaJogo` |
@@ -29,8 +29,7 @@ while (TelaAtual != Tela.Encerrar)
 | `RegrasLoja` | Preço com descontos e cupom, compra de itens e da conversa extra |
 | `RegrasItens` | Uso de consumíveis (coragem, interesse, satisfação) |
 | `RegrasEncontro` | Satisfação do encontro e faixa de resultado (Odiou a Adorou) |
-| `RegrasPresentes` | Reação ao presente: favorito, personalidade, surpresa e repetição |
-| `RegrasRelacionamento` | Nível (Match, Ficando, Namorando), interesse inicial, repetição de lugar e pedido de namoro |
+| `RegrasRelacionamento` | Nível (Match, Ficando, Namorando), interesse inicial, repetição de presente e lugar e pedido de namoro |
 | `RegrasCampanha` | Dias até o Dia dos Namorados por dificuldade e a dica do convite |
 | `RegrasDia` | Começo de um dia novo e conversas guardadas |
 | `RegrasEventos` | Notificações do celular |
@@ -101,7 +100,6 @@ classDiagram
     class RegrasLoja { +Preco() int +Comprar() ResultadoCompra +ComprarConversaExtra() ResultadoCompraConversa }
     class RegrasItens { +Usar(item, partida, momento) ResultadoUsoItem }
     class RegrasEncontro { +Calcular() ResultadoEncontro +Classificar(satisfacao) AvaliacaoEncontro }
-    class RegrasPresentes { +Classificar() ReacaoPresente +Avaliar() AvaliacaoPresente }
     class RegrasRelacionamento { +RegistrarEncontro() Relacionamento +ConfirmaNamoro() bool }
     class RegrasCampanha { +Nova(dificuldade) Campanha +AvancarDia() bool }
     class RegrasFinais { +Determinar(conversas, encontros, namoro) FinalJogo }
@@ -143,13 +141,12 @@ classDiagram
     class Npc {
         +string Id
         +Genero Genero
-        +string Personalidade
         +PreferenciasNpc Preferencias
         +List~TopicoDialogo~ Topicos
         +List~CapituloNpc~ Capitulos
         +LojaNpc Loja
     }
-    class Item { +string Id +CategoriaItem Categoria +int Preco +List~string~ Gostam +List~string~ Odeiam }
+    class Item { +string Id +CategoriaItem Categoria +int Preco +TipoEfeito Efeito }
     class PersistenciaJogo { +Salvar(DadosSalvos) +Carregar() DadosSalvos }
 
     Program --> Jogo
@@ -171,7 +168,6 @@ classDiagram
     ITelaJogo <|.. TelaFinal
     TelaEncontros --> LeitorEscolhasEncontro
     TelaEncontros --> RegrasEncontro
-    TelaEncontros --> RegrasPresentes
     TelaEncontros --> RegrasRelacionamento
     TelaLoja --> FluxoCompraConversa
     TelaPerfil --> FluxoCompraConversa
@@ -184,7 +180,6 @@ classDiagram
     ContextoJogo --> RegrasLoja
     RegrasConversa --> IAleatorio
     RegrasEventos --> IAleatorio
-    RegrasPresentes --> IAleatorio
     CarregadorCatalogo --> CatalogoJogo
     CatalogoJogo "1" *-- "*" Npc
     CatalogoJogo "1" *-- "*" Item
@@ -258,27 +253,16 @@ A `Campanha` guarda um `Relacionamento` por NPC com quem o jogador já saiu. O n
 
 Com nível 1 ou mais, o NPC aparece em "Meus matches" (uma conversa por dia com cada um) e usa os **capítulos** do nível, se existirem: diálogos novos e, opcionalmente, outros gostos (`Npc.TopicosDoNivel` e `Npc.PreferenciasDoNivel`). No Dia dos Namorados, um encontro bom com nível 3 vira pedido de namoro; se esse for o único encontro da noite, o final é o 7.
 
-## Encontro: satisfação e presentes
+## Encontro: satisfação
 
 A satisfação começa em 70:
 
-- **roupa e local:** +10 se forem os preferidos, −10 se não forem;
-- **presente:** decidido pela `RegrasPresentes` (tabela abaixo);
+- **roupa, presente e local:** +10 se forem os preferidos do NPC (ou os do capítulo atual), −10 se não forem (ir sem presente conta como errado);
 - **correria:** −10 para cada encontro além do primeiro na mesma noite;
-- **lugar repetido** com a mesma pessoa: −5;
+- **presente ou lugar repetido** com a mesma pessoa: −5 cada;
 - **perfume:** +10.
 
 O resultado fica entre 0 e 100.
-
-| Presente | Pontos (sorteados) |
-|---|---|
-| Favorito do NPC ou `presenteSurpresa` | +10 a +15 |
-| A personalidade do NPC gosta | +5 a +10 |
-| Neutro | −5 a +5 |
-| A personalidade do NPC odeia | −15 a −10 |
-| Sem presente | −10 |
-
-Cada vez que o mesmo presente já foi dado à mesma pessoa, tira 5 pontos (sem passar de −15). A personalidade fica no `Npc`, e não em `PreferenciasNpc`, para continuar valendo quando um capítulo troca as preferências.
 
 ## Velocidade do texto
 
@@ -292,4 +276,4 @@ Campos novos do save (`Campanha`, `VelocidadeTexto`) têm valor padrão. Quando 
 
 ## Por que as regras não usam `Random`
 
-As classes da pasta `Regras` recebem e devolvem dados (`ResultadoConvite`, `AvaliacaoPresente`...). As telas decidem o que escrever a partir desses resultados. Assim os testes conseguem conferir as regras sem simular o teclado, e o sorteio pode ser controlado com `IAleatorio`: nos testes, o `AleatorioFixo` escolhe o resultado do D20, do convite e dos pontos do presente.
+As classes da pasta `Regras` recebem e devolvem dados (`ResultadoConvite`, `ResultadoEncontro`...). As telas decidem o que escrever a partir desses resultados. Assim os testes conseguem conferir as regras sem simular o teclado, e o sorteio pode ser controlado com `IAleatorio`: nos testes, o `AleatorioFixo` escolhe o resultado do D20 e do convite.

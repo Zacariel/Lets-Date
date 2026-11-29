@@ -14,7 +14,7 @@ namespace JogoTextual.Regras
         /// (se for null, usa npc.Preferencias) e <paramref name="penalidadeRepeticao"/> desconta
         /// presente ou lugar repetidos com a mesma pessoa.
         public static ResultadoEncontro Calcular(Npc npc, string roupaId, string? presenteId, string localId, int totalEncontros,
-                  int bonus = 0, PreferenciasNpc? preferencias = null, int penalidadeRepeticao = 0,  int? pontosPresente = null)
+                                                 int bonus = 0, PreferenciasNpc? preferencias = null, int penalidadeRepeticao = 0)
         {
             PreferenciasNpc gostos = preferencias ?? npc.Preferencias; // NOVO
 
@@ -27,14 +27,10 @@ namespace JogoTextual.Regras
                 PenalidadeRepeticao = penalidadeRepeticao, // NOVO
                 Bonus = bonus
             };
-            
-            // Presente: se a tela mandou os pontos da personalidade, usa eles; senão, a regra antiga (+10 / -10).
-            resultado.PontosPresente = pontosPresente
-                ?? (resultado.PresenteCerto ? Constantes.AjusteEscolha : -Constantes.AjusteEscolha);
 
             int satisfacao = Constantes.SatisfacaoInicial;
             satisfacao += resultado.RoupaCerta ? Constantes.AjusteEscolha : -Constantes.AjusteEscolha;
-            satisfacao += resultado.PontosPresente;
+            satisfacao += resultado.PresenteCerto ? Constantes.AjusteEscolha : -Constantes.AjusteEscolha;
             satisfacao += resultado.LocalCerto ? Constantes.AjusteEscolha : -Constantes.AjusteEscolha;
             satisfacao -= resultado.PenalidadeEncontrosExtras;
             satisfacao -= penalidadeRepeticao; // NOVO

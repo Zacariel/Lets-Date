@@ -97,16 +97,4 @@ namespace JogoTextual.Dominio
         Gostou = 4,
         Adorou = 5
     }
-
-    
-    /// Como o NPC reagiu ao presente do encontro.
-    public enum ReacaoPresente
-    {
-        SemPresente,
-        Odiou,
-        Neutro,
-        Gostou,
-        Amou,
-        Surpresa   // "quebra de personalidade": o NPC ama um presente que não combina com ele
-    }
 }

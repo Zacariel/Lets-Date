@@ -13,9 +13,8 @@ Jogo textual em C#/.NET para console, feito na disciplina de **Lógica de Progra
 Você usa um aplicativo de encontros nos dias que antecedem o Dia dos Namorados. A cada dia tem **3 conversas** (4 com a conversa extra) para escolher boas respostas, flertar com a sorte do D20 e decidir a hora certa de **convidar** alguém para sair. À noite, escolhe **roupa, presente e local** de cada encontro.
 
 - **Campanha com dificuldade:** Fácil (1 semana), Médio (3 dias) ou Difícil (só o próprio Dia dos Namorados).
-- **12 personagens** (6 mulheres e 6 homens), cada um com personalidade, gostos e diálogos próprios.
+- **12 personagens** (6 mulheres e 6 homens), cada um com gostos e diálogos próprios.
 - **Relacionamentos:** encontros bons levam de Match a Ficando e a Namorando, com diálogos novos (capítulos) a cada nível.
-- **Presentes por personalidade:** cada personagem ama, gosta ou odeia certos presentes, e enjoa se você repetir.
 - Loja, inventário, anotações sobre cada pessoa, notificações do celular, descontos nas lojas dos personagens e velocidade do texto ajustável.
 - **7 finais**, uma galeria de finais e um histórico de avaliações.
 
@@ -24,7 +23,7 @@ Você usa um aplicativo de encontros nos dias que antecedem o Dia dos Namorados.
 ### Opção 1: pasta Jogo (mais fácil)
 
 1. Baixe o projeto: botão verde **Code → Download ZIP**, aqui no GitHub.
-2. Extraia o zip e entre na pasta **`Jogo`**.
+2. Extraia o zip e entre na pasta **`Lets-Date-M3-definitivo\Lets-Date-M3\Jogo`**.
 3. Dê dois cliques em **`Jogar.bat`**.
 
 O jogo precisa do **.NET Runtime 9 ou mais novo**. Se ele não estiver instalado, o `Jogar.bat` avisa e abre a página de download: https://dotnet.microsoft.com/download/dotnet/9.0 (escolha ".NET Runtime").
@@ -48,7 +47,7 @@ Se os acentos aparecerem errados no CMD, use o **Windows Terminal** ou rode `chc
 Depois de mudar o código ou os JSON, gere a pasta de novo. Na pasta `Lets-Date-M3-definitivo\Lets-Date-M3`:
 
 ```powershell
-dotnet publish src\JogoTextual\JogoTextual.csproj -c Release -p:UseAppHost=false -p:DebugType=none -o ..\..\Jogo
+dotnet publish src\JogoTextual\JogoTextual.csproj -c Release -p:UseAppHost=false -p:DebugType=none -o Jogo
 ```
 
 Isso atualiza o `LetsDate.dll` e a pasta `Dados` dentro de `Jogo`. O `Jogar.bat` e o `COMO JOGAR.txt` continuam lá.
@@ -61,11 +60,11 @@ Na pasta `Lets-Date-M3-definitivo\Lets-Date-M3`:
 dotnet test
 ```
 
-São 117 testes: as regras de conversa, loja, itens, encontros, presentes, relacionamentos, campanha e finais; a entrada de dados; o save; e a conferência dos arquivos de conteúdo. Incluem os três cenários pedidos na devolutiva da M2 (idade e opções inválidas, compra repetida da conversa extra e convite com interesse 59, 60 e 100).
+São 106 testes: as regras de conversa, loja, itens, encontros, relacionamentos, campanha e finais; a entrada de dados; o save; e a conferência dos arquivos de conteúdo. Incluem os três cenários pedidos na devolutiva da M2 (idade e opções inválidas, compra repetida da conversa extra e convite com interesse 59, 60 e 100).
 
 ### Partida repetível (para a apresentação)
 
-Defina a variável `LETSDATE_SEMENTE` para que os sorteios (personagens, D20, convite, presentes e notificações) se repitam sempre iguais:
+Defina a variável `LETSDATE_SEMENTE` para que os sorteios (personagens, D20, convite e notificações) se repitam sempre iguais:
 
 ```powershell
 $env:LETSDATE_SEMENTE = "7"
@@ -82,13 +81,13 @@ Lets-Date-M3-definitivo/Lets-Date-M3/
 │   ├── Jogo.cs                 ciclo principal: só faz as transições entre telas
 │   ├── Dominio/                classes de dados (estado, campanha, relacionamento, NPC, item, enums, resultados)
 │   ├── Dados/                  conteúdo em JSON + leitura e validação
-│   │   ├── npcs.json           personagens, diálogos, personalidades, capítulos e lojas
-│   │   ├── itens.json          presentes (com quem gosta e quem odeia) e itens especiais
+│   │   ├── npcs.json           personagens, diálogos, capítulos e lojas
+│   │   ├── itens.json          presentes e itens especiais da loja
 │   │   ├── encontro.json       roupas e locais
 │   │   ├── flertes.json        cantadas sorteadas no flerte
 │   │   ├── eventos.json        notificações do celular
 │   │   └── finais.json         textos dos sete finais
-│   ├── Regras/                 regras puras e testáveis (conversa, loja, encontro, presentes, campanha...)
+│   ├── Regras/                 regras puras e testáveis (conversa, loja, encontro, campanha...)
 │   ├── Telas/                  uma classe por tela (Login, Menu, Conversa, Matches, Loja, Encontros, Final...)
 │   ├── Interface/              entrada validada e saída formatada do console
 │   └── Persistencia/           save em JSON
@@ -98,7 +97,7 @@ Lets-Date-M3-definitivo/Lets-Date-M3/
 
 ## Adicionar personagens e itens
 
-Não é preciso mexer no código: basta editar os arquivos JSON da pasta `src/JogoTextual/Dados`. O jogo confere tudo ao abrir e avisa se alguma preferência, item, personalidade ou id estiver errado. Passo a passo: [como adicionar conteúdo](Lets-Date-M3-definitivo/Lets-Date-M3/docs/como-adicionar-conteudo.md).
+Não é preciso mexer no código: basta editar os arquivos JSON da pasta `src/JogoTextual/Dados`. O jogo confere tudo ao abrir e avisa se alguma preferência, item ou id estiver errado. Passo a passo: [como adicionar conteúdo](Lets-Date-M3-definitivo/Lets-Date-M3/docs/como-adicionar-conteudo.md).
 
 ## Documentação
 

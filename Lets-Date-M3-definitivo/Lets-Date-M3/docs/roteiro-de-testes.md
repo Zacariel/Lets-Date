@@ -53,25 +53,23 @@ Dicas para testar mais rápido:
 | 21 | Dia comum, conversas restantes | Sair para encontro; no fim do dia, "Fechar o aplicativo"; abrir de novo | "Você guardou ... conversa(s) da última vez." e o dia começa com 4. |
 | 22 | Fácil, conversa com interesse 75 | Olhar a opção 4 da conversa | "Chamar para encontro (chance de aceitar: 75%)". No Médio aparece "pode aceitar"; no Difícil, nada. |
 
-## Encontros, presentes e relacionamento
+## Encontros e relacionamento
 
 | # | Situação | Ação | Resultado esperado |
 |---|---|---|---|
-| 23 | Encontro com o Rafael | Elegante, vinho (favorito) e restaurante, 1 encontro só | Presente entre +10 e +15, "abriu um sorriso enorme..." e 100 pontos. |
-| 24 | Encontro com o Bruno (aventureiro) | Levar chocolates | Presente entre −15 e −10, em vermelho: "forçou um sorriso, mas claramente não gostou." |
-| 25 | Encontro com o Rafael (sofisticado, odeia pelúcia) | Levar pelúcia | Quebra de personalidade: +10 a +15 e a fala "Eu... sempre quis um desses. Não conta pra ninguém, tá?" |
-| 26 | Segundo encontro com a mesma pessoa | Levar o mesmo presente do primeiro | "(De novo esse presente?)" e 5 pontos a menos que o normal. |
-| 27 | Segundo encontro com a mesma pessoa | Ir ao mesmo lugar do primeiro | "Repetiu o lugar de outro encontro: −5". |
-| 28 | Fase de encontro com 3 encontros | Acertar roupa, presente favorito e local em todos | Cada encontro fica entre 80 e 85 (70 + 10 + 10 + presente de 10 a 15 − 20 de correria). |
-| 29 | Primeiro encontro com 61+ pontos | — | "Relacionamento com ...: Sem match → Match!". O NPC aparece em "Meus matches". |
-| 30 | Match | Menu → Meus matches → conversar | A conversa começa com 35 de interesse. No mesmo dia, o NPC aparece como "(vocês já conversaram hoje)". |
-| 31 | Maria em Match (nível 1) | Conversar pelos matches | Aparecem os diálogos do capítulo 1 (a cachorrinha Pipoca doente), não as perguntas do primeiro contato. |
-| 32 | Dia dos Namorados, nível 3 com alguém | Um único encontro com 61+ pontos | "... segura sua mão e pergunta: 'Quer namorar comigo?' ♥" e Final 7 – Felizes para sempre. |
+| 23 | Encontro com o Rafael | Elegante, vinho e restaurante, 1 encontro só | Roupa, presente e local com +10 cada e 100 pontos. |
+| 24 | Encontro com o Bruno | Levar chocolates | Linha do presente em vermelho com −10. |
+| 25 | Segundo encontro com a mesma pessoa | Levar o mesmo presente e ir ao mesmo lugar do primeiro | "Repetiu presente ou lugar de outro encontro: −10" (−5 de cada). |
+| 26 | Fase de encontro com 3 encontros | Acertar tudo em todos | Cada encontro fica com 80 (70 + 30 − 20 de correria). |
+| 27 | Primeiro encontro com 61+ pontos | — | "Relacionamento com ...: Sem match → Match!". O NPC aparece em "Meus matches". |
+| 28 | Match | Menu → Meus matches → conversar | A conversa começa com 35 de interesse. No mesmo dia, o NPC aparece como "(vocês já conversaram hoje)". |
+| 29 | Maria em Match (nível 1) | Conversar pelos matches | Aparecem os diálogos do capítulo 1 (a cachorrinha Pipoca doente), não as perguntas do primeiro contato. |
+| 30 | Dia dos Namorados, nível 3 com alguém | Um único encontro com 61+ pontos | "... segura sua mão e pergunta: 'Quer namorar comigo?' ♥" e Final 7 – Felizes para sempre. |
 
 ## Configurações
 
 | # | Situação | Ação | Resultado esperado |
 |---|---|---|---|
-| 33 | Configurações | Velocidade do texto → Lento | A frase de exemplo aparece letra por letra, devagar. |
-| 34 | Velocidade Lento | Conversar com alguém | As falas do NPC aparecem devagar; menus, barras e narração aparecem na hora. |
-| 35 | Velocidade escolhida | Fechar e abrir o jogo | Configurações mostra a mesma velocidade. Saves antigos começam em "Normal". |
+| 31 | Configurações | Velocidade do texto → Lento | A frase de exemplo aparece letra por letra, devagar. |
+| 32 | Velocidade Lento | Conversar com alguém | As falas do NPC aparecem devagar; menus, barras e narração aparecem na hora. |
+| 33 | Velocidade escolhida | Fechar e abrir o jogo | Configurações mostra a mesma velocidade. Saves antigos começam em "Normal". |
