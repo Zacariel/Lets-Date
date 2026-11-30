@@ -579,15 +579,6 @@
         ]
       },
       {
-        "fala": "Dar aula de história para crianças é sempre uma aventura. Preciso transformar guerras e revoluções em histórias que chamem a atenção delas. Mesmo com anos de sala de aula, nunca estou preparado para todas as perguntas inesperadas haha.",
-        "opcoes": [
-          { "qualidade": "Bom",     "texto": "Mesmo assim, parece ser muito divertido ensinar crianças.", "resposta": "E é mesmo, a curiosidade delas é incrível. Às vezes fazem perguntas melhores que meus próprios alunos adultos." },
-          { "qualidade": "Regular", "texto": "Imagino que deva ser bastante trabalhoso manter a atenção delas.", "resposta": "Nem me fale! Quase nunca ficam em silencio, parece que estou sempre negociando minha própria sobrevivência." },
-          { "qualidade": "Ruim",    "texto": "Eu não teria paciência para responder tanta pergunta.", "resposta": "Isso vem com o tempo, é fundamental para eles fazer tantas perguntas nessa idade." },
-          { "qualidade": "Pessimo", "texto": "Crianças não precisam aprender tanta história assim.", "resposta": "Claro, porque conheceríamos o passado quando podemos simplesmente repetir os mesmos erros? Brilhante opinião." }
-        ]
-      },
-      {
         "fala": "Estou aprendendo italiano. É um idioma bonito, e quero conseguir conversar durante minhas viagens. Minha pronúncia vem sido o maior problema... ainda parece uma tentativa de assassinato da língua italiana.",
         "opcoes": [
           { "qualidade": "Bom",     "texto": "Tenho vontade de aprender, mas acho muito complicado.", "resposta": "Não se preocupe com isso, podemos praticar juntos. Eu sou um ótimo professor mesmo haha" },
@@ -606,7 +597,56 @@
       "estudar",
       "faculdade"
     ],
-    "reacaoBiografia": "Parece que esta conversa vai ser interessante..."
+    "reacaoBiografia": "Parece que esta conversa vai ser interessante...",
+    
+    "capitulos": [
+      {
+        "nivel": 1,
+        "topicos": [
+          {
+            "fala": "Fiquei pensando em uma coisa depois do nosso encontro: você parece ter um jeito muito próprio de enxergar o mundo. Confesso que fiquei curioso para conhecer melhor essa sua perspectiva.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "E eu quero conhecer melhor esse seu lado curioso também.", "resposta": "Então temos um acordo! Vamos decobrindo um pouco mais um sobre o outro, sem pressa." },
+              { "qualidade": "Regular", "texto": "Acho que ainda temos bastante tempo para isso.", "resposta": "Concordo plenamente. As melhores descobertas raramente acontecem com hora marcada, não é mesmo?." },
+              { "qualidade": "Ruim",    "texto": "Não acho que tenha nada tão interessante para descobrir.", "resposta": "Discordo, mas respeito sua opinião. Às vezes somos os últimos a reconhecer nossas próprias qualidades." },
+              { "qualidade": "Pessimo", "texto": "Você está pensando demais em algo que foi só um encontro.", "resposta": "Talvez seja meu defeito de professor: acabo analisando até os acontecimentos mais simples. Vou tentar relaxar mais." }
+            ]
+          },
+          {
+            "fala": "Dar aula de história para crianças é sempre uma aventura. Preciso transformar guerras e revoluções em histórias que chamem a atenção delas. Mesmo com anos de sala de aula, nunca estou preparado para todas as perguntas inesperadas haha.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Mesmo assim, parece ser muito divertido ensinar crianças.", "resposta": "E é mesmo, a curiosidade delas é incrível. Às vezes fazem perguntas melhores que meus próprios alunos adultos." },
+              { "qualidade": "Regular", "texto": "Imagino que deva ser bastante trabalhoso manter a atenção delas.", "resposta": "Nem me fale! Quase nunca ficam em silencio, parece que estou sempre negociando minha própria sobrevivência." },
+              { "qualidade": "Ruim",    "texto": "Eu não teria paciência para responder tanta pergunta.", "resposta": "Isso vem com o tempo, é fundamental para eles fazer tantas perguntas nessa idade." },
+              { "qualidade": "Pessimo", "texto": "Crianças não precisam aprender tanta história assim.", "resposta": "Claro, porque conheceríamos o passado quando podemos simplesmente repetir os mesmos erros? Brilhante opinião." }
+            ]
+          }
+        ]
+      },
+      {
+        "nivel": 2,
+        "topicos": [
+          {
+            "fala": "Estava pensando em preparar um jantar para nós dois. Posso escolher o cardápio, abrir uma boa conversa e até deixar você escolher a música. Só não prometo seguir a receita à risca.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Adorei! Mas quero participar da preparação também.", "resposta": "Combinado! Cozinhar acompanhado pode ser ainda melhor. Só precisamos decidir quem será responsável por evitar um desastre culinário." },
+              { "qualidade": "Regular", "texto": "Gostei da ideia, espero que esse improviso me surpreenda!", "resposta": "Que falta de confiança! Prometo fazer o possível para que nossa noite seja lembrada pela comida, não pelos incidentes." },
+              { "qualidade": "Ruim",    "texto": "Prefiro que a gente saia para jantar em algum restaurante.", "resposta": "Se você diz. Podemos guardar o jantar em casa para outra ocasião." },
+              { "qualidade": "Pessimo", "texto": "Não quero esse tipo de programa com você.", "resposta": "Anotado, então. Não vou insistir em uma ideia que não lhe agrada." }
+            ]
+          },
+          {
+            "fala": "Gosto de como posso conversar sobre qualquer assunto com você, mas também gosto daqueles momentos em que não precisamos dizer muita coisa. É curioso como sua presença tem me feito bem.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Sinto o mesmo. Até o silêncio fica confortável quando estou com você.", "resposta": "Que bom saber disso. Talvez estejamos descobrindo algo raro: alguém com quem até o silêncio é uma boa conversa." },
+              { "qualidade": "Regular", "texto": "Também gosto de estar com você. Vamos deixar as coisas acontecerem com calma.", "resposta": "Sem pressa. Estou bastante satisfeito com o rumo que estamos tomando." },
+              { "qualidade": "Ruim",    "texto": "Acho que você está romantizando demais nossa relação.", "resposta": "Posso estar buscando muitas explicações mesmo. Mas o que sinto é sincero." },
+              { "qualidade": "Pessimo", "texto": "Não quero criar esse tipo de expectativa entre nós.", "resposta": "Entendo perfeitamente. Prefiro respeitar o que você sente a construir expectativas que não compartilhamos." }
+            ]
+          }
+        ]
+      }
+    ]
   },
 
 // NPCS MULHERES
@@ -1083,16 +1123,7 @@
             { "qualidade": "Ruim",    "texto": "Não vejo sentido em comprar livros usados quando existem edições novas.", "resposta": "Acredito que outras pessoas pensem muito semelhante a você, felizmente, não são todas." },
             { "qualidade": "Pessimo", "texto": "Tenho um certo preconceito em comprar livros usados.", "resposta": "Um preconceito sem fundamento, de certo. Livros usados carregam marcas do tempo que tornam cada exemplar um pouco mais especial." }
         ]
-      },
-      {
-        "fala": "Recentemente adquiri o hábito de fazer caminhadas sem destino definido. Tenho observado a cidade e estou descobrindo novos lugares que normalmente passariam despercebidos por mim.",
-        "opcoes": [
-           { "qualidade": "Bom",     "texto": "Parece ótimo. Às vezes os melhores passeios são aqueles que não precisam de planejamento.", "resposta": "Concordo! Já encontrei lugares encantadores simplesmente por decidir seguir uma rua diferente da habitual." },
-           { "qualidade": "Regular", "texto": "Gosto de caminhar, mas prefiro escolher um destino antes de sair.", "resposta": "Sim, também tem seu charme. Pelo menos você sempre sabe para onde está indo, ao contrário de mim em algumas tardes! Hahaha." },
-           { "qualidade": "Ruim",    "texto": "Prefiro aproveitar meu tempo livre em casa, não vejo muita graça em andar sem motivo.", "resposta": "Entendo, é um pensamento bastante simples e comum. Para mim, mudar um pouco de cenário faz muito bem." },
-           { "qualidade": "Pessimo", "texto": "Isso parece uma grande perda de tempo. Você deveria ter objetivos mais definidos.", "resposta": "Nem todo tempo gasto precisa ter uma finalidade. Às vezes, simplesmente aproveitar a viagem e a companhia já é suficiente." }
-        ]
-      }    
+      }  
     ],
     "conviteAceito": "Será um prazer, {apelido}. Estou curiosa para continuar esta conversa pessoalmente.",
     "conviteRecusado": "Agradeço o convite, {apelido}, mas acho que ainda não é o momento.",
@@ -1103,7 +1134,56 @@
       "filme",
       "poesia"
     ],
-    "reacaoBiografia": "Notei que você mencionou {palavra} na sua biografia, {apelido}. Isso diz muito sobre uma pessoa."
+    "reacaoBiografia": "Notei que você mencionou {palavra} na sua biografia, {apelido}. Isso diz muito sobre uma pessoa.",
+    
+    "capitulos": [
+      {
+        "nivel": 1,
+        "topicos": [
+          {
+            "fala": "Gostei muito de nosso encontro. Fiquei pensando em algumas coisas que conversamos e percebi que ainda tenho muitas perguntas para fazer a você. Espero que não se importe com minha curiosidade.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "De jeito nenhum! Adorei conversar com você e ouvir suas ideias.", "resposta": "Fico contente. É raro encontrar alguém com quem uma conversa seja tão natural. Espero que possamos repetir a experiência em breve." },
+              { "qualidade": "Regular", "texto": "Hahaha, depende das perguntas. Algumas podem ser difíceis de responder.", "resposta": "Prometo não transformar nosso próximo encontro em uma entrevista. Embora seja difícil resistir à vontade de fazer perguntas mais complexas haha." },
+              { "qualidade": "Ruim",    "texto": "Não sou muito fã de conversas tão profundas.", "resposta": "Compreendo. Nem todos ficam confortáveis com essas situações." },
+              { "qualidade": "Pessimo", "texto": "Acho que você pensa demais sobre coisas simples.", "resposta": "Talvez. Mas acredito que até as coisas mais simples mereçam um pouco de atenção." }
+            ]
+          },
+          {
+            "fala": "Recentemente adquiri o hábito de fazer caminhadas sem destino definido. Tenho observado a cidade e estou descobrindo novos lugares que normalmente passariam despercebidos por mim.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Parece ótimo. Às vezes os melhores passeios são aqueles que não precisam de planejamento.", "resposta": "Concordo! Já encontrei lugares encantadores simplesmente por decidir seguir uma rua diferente da habitual." },
+              { "qualidade": "Regular", "texto": "Gosto de caminhar, mas prefiro escolher um destino antes de sair.", "resposta": "Sim, também tem seu charme. Pelo menos você sempre sabe para onde está indo, ao contrário de mim em algumas tardes! Hahaha." },
+              { "qualidade": "Ruim",    "texto": "Prefiro aproveitar meu tempo livre em casa, não vejo muita graça em andar sem motivo.", "resposta": "Entendo, é um pensamento bastante simples e comum. Para mim, mudar um pouco de cenário faz muito bem." },
+              { "qualidade": "Pessimo", "texto": "Isso parece uma grande perda de tempo. Você deveria ter objetivos mais definidos.", "resposta": "Nem todo tempo gasto precisa ter uma finalidade. Às vezes, simplesmente aproveitar a viagem e a companhia já é suficiente." }
+            ]
+          }
+        ]
+      },
+      {
+        "nivel": 2,
+        "topicos": [
+          {
+            "fala": "Estava organizando alguns livros no sebo e me peguei imaginando quais histórias você gostaria de ler. Acho que já estou começando a prestar atenção demais nos seus gostos.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Adoro que você pense em mim assim. Quero conhecer suas histórias favoritas também.", "resposta": "Então teremos muito o que conversar! Quem sabe um dia escolhemos um livro juntos e passamos a tarde lendo lado a lado?" },
+              { "qualidade": "Regular", "texto": "Hahaha, espero que suas recomendações sejam boas!", "resposta": "Aceito o desafio. Mas aviso que sou bastante exigente quando o assunto é literatura." },
+              { "qualidade": "Ruim",    "texto": "Não precisa gastar seu tempo pensando nos meus gostos.", "resposta": "Não é um esforço, acredite. Gosto de descobrir essas pequenas coisas sobre você." },
+              { "qualidade": "Pessimo", "texto": "Você está levando isso muito a sério.", "resposta": "Talvez eu esteja demonstrando mais interesse do que você esperava. Vou respeitar seu ritmo." }
+            ]
+          },
+          {
+            "fala": "Preciso confessar que, no nosso último encontro, fiquei com vontade de segurar sua mão por mais tempo. Acabei não fazendo isso porque fiquei um pouco tímida... engraçado, não costumo ser assim.",
+            "opcoes": [
+              { "qualidade": "Bom",     "texto": "Da próxima vez não precisa ficar tímida. Eu também queria segurar sua mão.", "resposta": "Então vou cobrar isso no nosso próximo passeio. E talvez eu aproveite para roubar um beijo seu também, se você permitir." },
+              { "qualidade": "Regular", "texto": "Hahaha, achei que você fosse mais corajosa!", "resposta": "Olha só, agora está usando minha própria personalidade contra mim! Acho que você desperta um lado diferente em mim." },
+              { "qualidade": "Ruim",    "texto": "Não percebi isso. Talvez seja melhor deixar acontecer naturalmente.", "resposta": "Concordo. Não quero apressar nada. Mas confesso que gosto da ideia de ficarmos perto..." },
+              { "qualidade": "Pessimo", "texto": "Não gosto muito desse tipo de demonstração de carinho.", "resposta": "Entendo. Obrigada por me contar. Quero que nossos momentos sejam confortáveis para nós dois." }
+            ]
+          }
+        ]
+      }
+    ]
   },
   
   {
