@@ -11,6 +11,8 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
+rem Se o jogo estiver dentro do projeto, usa os dados mais novos de src\JogoTextual\Dados
+if exist "..\src\JogoTextual\Dados\npcs.json" copy /Y "..\src\JogoTextual\Dados\*.json" "Dados\" >nul
 dotnet LetsDate.dll
 echo.
 pause
