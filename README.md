@@ -92,16 +92,12 @@ Lets-Date-M3-definitivo/Lets-Date-M3/
 │   ├── Interface/              entrada validada e saída formatada do console
 │   └── Persistencia/           save em JSON
 ├── tests/JogoTextual.Tests/    testes xUnit das regras, da entrada e dos dados
-└── docs/                       arquitetura, guia de conteúdo, roteiro de testes e registro de uso de IA
+└── docs/                       arquitetura, roteiro de testes e registro de uso de IA
 ```
 
-## Adicionar personagens e itens
-
-Não é preciso mexer no código: basta editar os arquivos JSON da pasta `src/JogoTextual/Dados`. O jogo confere tudo ao abrir e avisa se alguma preferência, item ou id estiver errado. Passo a passo: [como adicionar conteúdo](Lets-Date-M3-definitivo/Lets-Date-M3/docs/como-adicionar-conteudo.md).
 
 ## Documentação
 
 - [Arquitetura e diagramas](Lets-Date-M3-definitivo/Lets-Date-M3/docs/arquitetura.md)
-- [Como adicionar conteúdo](Lets-Date-M3-definitivo/Lets-Date-M3/docs/como-adicionar-conteudo.md)
 - [Roteiro de testes manuais](Lets-Date-M3-definitivo/Lets-Date-M3/docs/roteiro-de-testes.md)
 - [Registro de uso de IA](Lets-Date-M3-definitivo/Lets-Date-M3/docs/registro-uso-ia.md)
