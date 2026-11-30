@@ -16,7 +16,6 @@
     "nome": "Davi Rocha",
     "idade": 31,
     "genero": "Homem",
-    "personalidade": "fofo",
     "biografia": "Confeiteiro e dono da Confeitaria Doce Rocha. Chorei em todos os filmes de romance que já vi e não tenho vergonha disso. Procuro alguém para dividir a pipoca (e os bolos).",
     "preferencias": { "roupa": "romantico", "presente": "pelucia", "local": "cinema" },
     "loja": { "nome": "Confeitaria Doce Rocha", "itens": [ "chocolates" ], "desconto": 40 },
@@ -224,9 +223,6 @@
     "nome": "Rafael Marco Antunes",
     "idade": 34,
     "genero": "Homem",
-    "personalidade": "sofisticado",
-    "presenteSurpresa": "pelucia",
-    "reacaoSurpresa": "Eu... sempre quis um desses. Não conta pra ninguém, tá?",
     "biografia": "Advogado e sommelier nas horas vagas. Acredito que um bom vinho e uma boa conversa resolvem quase tudo. Pontualidade é um charme.",
     "preferencias": { "roupa": "elegante", "presente": "vinho", "local": "restaurante" },
     "topicos": [
@@ -333,7 +329,6 @@
     "nome": "Bruno Silveira",
     "idade": 27,
     "genero": "Homem",
-    "personalidade": "aventureiro",
     "biografia": "Instrutor de surf, acordo às 5h pra pegar onda. Se tiver show de rock na orla, tô dentro. Procuro alguém pra dividir o pôr do sol.",
     "preferencias": { "roupa": "esportivo", "presente": "ingressos-show", "local": "casa-show" },
     "topicos": [
@@ -441,7 +436,6 @@
     "nome": "Igor Martins",
     "idade": 20,
     "genero": "Homem",
-    "personalidade": "fofo",
     "biografia": "Estudante de moda e cinéfilo assumido. Amo sair nas noites de estreia e ver os figurinos impecáveis, procuro uma conpanhia interessante pras minhas aventuras.",
     "preferencias": { "roupa": "romantico", "presente": "chocolates", "local": "cinema" },
     "topicos": [
@@ -548,7 +542,6 @@
     "nome": "Gabriel Silva",
     "idade": 31,
     "genero": "Homem",
-    "personalidade": "intelectual",
     "biografia": "Professor de história, apaixonado por viagens, gastronomia e boas conversas. Curioso, irônico e sempre pronto para uma aventura ou uma discussão aleatória.",
     "preferencias": { "roupa": "casual", "presente": "livro", "local": "restaurante" },
     "topicos": [
@@ -657,7 +650,6 @@
     "nome": "Marina Fernanda Costa",
     "idade": 20,
     "genero": "Mulher",
-    "personalidade": "intelectual",
     "biografia": "Gosto de ler, visitar lugares tranquilos e aproveitar os pequenos momentos da vida. Busco uma conversa que faça o tempo passar sem eu perceber.",
     "preferencias": { "roupa": "casual", "presente": "livro", "local": "cafeteria" },
     "topicos": [
@@ -763,7 +755,6 @@
     "nome": "Bianca Oliveira Valença",
     "idade": 31,
     "genero": "Mulher",
-    "personalidade": "aventureiro",
     "biografia": "Apaixonadaa por desafios! Adoro praticar esportes e conhecer pessoas que não têm medo de sair da rotina. Não gosto de ficar parada e estou sempre procurando alguma coisa nova para fazer!",
     "preferencias": { "roupa": "esportivo", "presente": "jogo-tabuleiro", "local": "parque" },
     "topicos": [
@@ -869,7 +860,6 @@
     "nome": "Isabella Augusta",
     "idade": 37,
     "genero": "Mulher",
-    "personalidade": "sofisticado",
     "biografia": "Fotógrafa profissional, trabalho há muitos anos registrando histórias através das minhas lentes. Adoro conhecer lugares novos, fotografar pessoas e capturar aqueles momentos que passam despercebidos pela maioria.",
     "preferencias": { "roupa": "elegante", "presente": "flores", "local": "restaurante" },
     "topicos": [
@@ -975,9 +965,6 @@
     "nome": "Alana Martins",
     "idade": 19,
     "genero": "Mulher",
-    "personalidade": "festeiro",
-    "presenteSurpresa": "livro",
-    "reacaoSurpresa": "Ninguém nunca me deu um livro! Vou ler inteirinho, juro!",
     "biografia": "Procuro alguém pra me divertir, sair pra beber e passar altas noites fora! Conheço a cidade toda e posso te levar para várias baladas diferentes!!",
     "preferencias": { "roupa": "sexy", "presente": "vinho", "local": "balada" },
     "topicos": [
@@ -1084,7 +1071,6 @@
     "nome": "Roberta Cunha",
     "idade": 30,
     "genero": "Mulher",
-    "personalidade": "intelectual",
     "biografia": "Uma apreciadora da boa literatura, amante de filmes dramáticos e dona de um pequeno sebo. Nada melhor do que aproveitar o tempo livre com muita cultura ou longas caminhadas pela beira do mar.",
     "preferencias": { "roupa": "romantico", "presente": "livro", "local": "praia" },
     "loja": { "nome": "Sebo da Roberta", "itens": [ "livro" ], "desconto": 50 },
@@ -1192,7 +1178,6 @@
     "nome": "Maria Antônia",
     "idade": 27,
     "genero": "Mulher",
-    "personalidade": "fofo",
     "biografia": "Estudante de veterinária 6/10. AMO meus cachorros e ADORO aproveitar a natureza!! Procurando um relacionamento sério! ^^",
     "preferencias": { "roupa": "esportivo", "presente": "flores", "local": "praca" },
     "topicos": [
