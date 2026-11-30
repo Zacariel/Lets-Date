@@ -11,8 +11,17 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
-rem Se o jogo estiver dentro do projeto, usa os dados mais novos de src\JogoTextual\Dados
-if exist "..\src\JogoTextual\Dados\npcs.json" copy /Y "..\src\JogoTextual\Dados\*.json" "Dados\" >nul
+rem Os dados do jogo ficam em src\JogoTextual\Dados; copia os mais novos antes de abrir
+if exist "..\src\JogoTextual\Dados\npcs.json" (
+  if not exist "Dados" mkdir "Dados"
+  copy /Y "..\src\JogoTextual\Dados\*.json" "Dados\" >nul
+)
+if not exist "Dados\npcs.json" (
+  echo Nao achei os dados do jogo.
+  echo Baixe o projeto inteiro (Code ^> Download ZIP^) e abra o Jogar.bat de dentro dele.
+  pause
+  exit /b 1
+)
 dotnet LetsDate.dll
 echo.
 pause
