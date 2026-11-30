@@ -279,8 +279,8 @@ Campos novos do save (`Campanha`, `VelocidadeTexto`) têm valor padrão. Quando 
 Principais Alterações:
 
 - **Campanha:** a principal mudança da M2 para M3 foi a adição de níveis de "dificuldade", onde o jogador pode começar a sete, três ou zero dias até o dia dos namorados;
-- **Match:** disponível na tela inicial do aplicativo, agora o jogador pode acessar perfis de pessoas com quem já saiu casa tenha escolhido uma dificuldade diferente da difícil;
-- **Níveis de diálogo:** caso o jogador tenha dado match, e o jogador ainda tenha dias sobrando, ele pode continnuar as suas conversas e desbloquear novos níveis de diálogos;
+- **Match:** disponível na tela inicial do aplicativo, agora o jogador pode acessar perfis de pessoas com quem já saiu caso tenha escolhido uma dificuldade diferente da difícil;
+- **Níveis de diálogo:** caso o jogador tenha dado match pelo menos uma vez, e ainda tenha dias sobrando, ele pode continnuar as suas conversas e desbloquear novos níveis de diálogos com os NPCs;
 - **Loja:** a loja foi totalmente implementada.
 
 Alterações Gerais:
