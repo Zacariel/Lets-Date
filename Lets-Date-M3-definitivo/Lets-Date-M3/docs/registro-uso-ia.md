@@ -2,7 +2,7 @@
 
 ## M1 e M2
 
-Até a entrega da M2, a equipe declara que nenhuma ferramenta de IA generativa foi usada (declaração registrada no documento da M2 e no itch.io).
+Até a entrega da M2, a equipe declara que nenhuma ferramenta de IA generativa foi usada.
 
 ## M3
 
