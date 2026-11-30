@@ -23,7 +23,7 @@ Você usa um aplicativo de encontros nos dias que antecedem o Dia dos Namorados.
 ### Opção 1: pasta Jogo (mais fácil)
 
 1. Baixe o projeto: botão verde **Code → Download ZIP**, aqui no GitHub.
-2. Extraia o zip e entre na pasta **`Lets-Date-M3-definitivo\Lets-Date-M3\Jogo`**.
+2. Extraia o zip e entre na pasta **`Lets-Date-M3-definitivo`**.
 3. Dê dois cliques em **`Jogar.bat`**.
 
 O jogo precisa do **.NET Runtime 9 ou mais novo**. Se ele não estiver instalado, o `Jogar.bat` avisa e abre a página de download: https://dotnet.microsoft.com/download/dotnet/9.0 (escolha ".NET Runtime").
