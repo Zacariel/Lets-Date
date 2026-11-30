@@ -274,6 +274,23 @@ A `SaidaConsole` começa com velocidade 0 e escreve sempre pelo `TextWriter` rec
 
 Campos novos do save (`Campanha`, `VelocidadeTexto`) têm valor padrão. Quando um save antigo não tem o campo, o jogo usa esse padrão em vez de quebrar. Se o arquivo estiver corrompido, ele é copiado para `save_letsdate.json.bak` e um perfil novo é criado.
 
+## Alterações da M2 para M3
+
+Principais Alterações:
+
+- **Campanha:** a principal mudança da M2 para M3 foi a adição de níveis de "dificuldade", onde o jogador pode começar a sete, três ou zero dias até o dia dos namorados;
+- **Match:** disponível na tela inicial do aplicativo, agora o jogador pode acessar perfis de pessoas com quem já saiu casa tenha escolhido uma dificuldade diferente da difícil;
+- **Níveis de diálogo:** caso o jogador tenha dado match, e o jogador ainda tenha dias sobrando, ele pode continnuar as suas conversas e desbloquear novos níveis de diálogos;
+- **Loja:** a loja foi totalmente implementada.
+
+Alterações Gerais:
+
+- Foram feitas as correções dos problemas observados e informados pelo professor por meio do feedback da M2;
+- Implementação de novos personagens, itens para loja e opções de encontro.
+
+Para além disso, o grupo manteve a base do projeto e a ideia desenvolvida durante a M1 e M2.
+
+
 ## Por que as regras não usam `Random`
 
 As classes da pasta `Regras` recebem e devolvem dados (`ResultadoConvite`, `ResultadoEncontro`...). As telas decidem o que escrever a partir desses resultados. Assim os testes conseguem conferir as regras sem simular o teclado, e o sorteio pode ser controlado com `IAleatorio`: nos testes, o `AleatorioFixo` escolhe o resultado do D20 e do convite.
