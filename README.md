@@ -4,9 +4,8 @@
 
 Jogo textual em C#/.NET para console, feito na disciplina de **Lógica de Programação** (Design de Games, 2026-02).
 
-**Equipe:** Kimberly Bernardo da Silva, Lucas Gonçalves e Rau Guerreiro Weiss
-
-**Professor:** Marcelo
+**Equipe:** Kimberly Bernardo da Silva, Lucas Gonçalves e Rau Guerreiro Weiss.
+**Professor:** Marcelo Dornbusch Lopes.
 
 **Página no itch.io:** https://rauweiss.itch.io/lets-date
 
