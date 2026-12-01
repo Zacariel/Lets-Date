@@ -286,6 +286,8 @@ Principais Alterações:
 Alterações Gerais:
 
 - Foram feitas as correções dos problemas observados e informados pelo professor por meio do feedback da M2;
+- Reorganização do arquivo para uma melhor compreenção do projeto;
+- Adição de cores para um visual mais interessante ao "aplicativo";
 - Implementação de novos personagens, itens para loja e opções de encontro.
 
 Para além disso, o grupo manteve a base do projeto e a ideia desenvolvida durante a M1 e M2.
