@@ -98,6 +98,6 @@ Lets-Date-M3-definitivo/Lets-Date-M3/
 
 ## Documentação
 
-- [Arquitetura e diagramas](Lets-Date-M3-definitivo/Lets-Date-M3/docs/arquitetura.md)
-- [Roteiro de testes manuais](Lets-Date-M3-definitivo/Lets-Date-M3/docs/roteiro-de-testes.md)
-- [Registro de uso de IA](Lets-Date-M3-definitivo/Lets-Date-M3/docs/registro-uso-ia.md)
+- [Arquitetura e diagramas](Lets-Date-M3-definitivo/Lets-Date-M3/docs/arquitetura.md);
+- [Roteiro de testes manuais](Lets-Date-M3-definitivo/Lets-Date-M3/docs/roteiro-de-testes.md);
+- [Registro de uso de IA](Lets-Date-M3-definitivo/Lets-Date-M3/docs/registro-uso-ia.md).
